@@ -1,0 +1,581 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uni-Makers EPSE//Radar de eventos tech//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar de eventos tech · Uni-Makers EPSE
+X-WR-CALDESC:Competiciones de robótica\, hackatones\, tecnología y espaci
+ o. Solo eventos con fecha confirmada.
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ces-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027 [Tecnología]
+LOCATION:Las Vegas Convention Center y otras sedes\, Las Vegas\, Estados Un
+ idos
+DESCRIPTION:La mayor feria de electrónica de consumo del mundo: IA\, robó
+ tica\, movilidad y dispositivos. Solo para profesionales del sector (mayor
+ es de 18).\n\nWeb oficial: https://www.ces.tech/\nFecha comprobada en: htt
+ ps://www.ces.tech/About-CES.aspx
+URL:https://www.ces.tech/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ise-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+SUMMARY:ISE 2027 · Integrated Systems Europe [Tecnología]
+LOCATION:Fira de Barcelona Gran Via y Montjuïc\, Barcelona\, España
+DESCRIPTION:Feria mundial de audiovisuales e integración de sistemas: dom
+ ótica\, control\, IoT y edificios inteligentes.\n\nWeb oficial: https://w
+ ww.iseurope.org/\nFecha comprobada en: https://www.residentialsystems.com/
+ events/ise/registration-opens-for-ise-2027
+URL:https://www.iseurope.org/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027 [Tecnología]
+LOCATION:Fira Gran Via\, Barcelona\, España
+DESCRIPTION:El gran congreso mundial de conectividad: 5G/6G\, IA\, disposit
+ ivos y telecomunicaciones.\n\nWeb oficial: https://www.mwcbarcelona.com/\n
+ Fecha comprobada en: https://www.gsma.com/about-us/regions/eurasia/gsma_ev
+ ents/test-2/
+URL:https://www.mwcbarcelona.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hannover-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:Hannover Messe 2027 [Tecnología]
+LOCATION:Messegelände Hannover\, Hannover\, Alemania
+DESCRIPTION:La feria industrial más importante del mundo: automatización\
+ , robótica industrial\, energía y digitalización. España es el país s
+ ocio de 2027.\n\nWeb oficial: https://www.hannovermesse.de/en/\nFecha comp
+ robada en: https://www.hannovermesse.de/en/for-visitors/opening-hours/
+URL:https://www.hannovermesse.de/en/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-summit-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:South Summit Madrid 2027 [Tecnología]
+LOCATION:Zona de las Cinco Torres (sede nueva)\, Madrid\, España
+DESCRIPTION:Gran encuentro de startups\, inversores y empresas del sur de E
+ uropa. Concurso de startups y programa de estudiantes.\n\nWeb oficial: htt
+ ps://www.southsummit.io/madrid/\nFecha comprobada en: https://www.opencuri
+ ous.com/tech-events/south-summit-madrid-2027
+URL:https://www.southsummit.io/madrid/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:des-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:DES · Digital Enterprise Show 2027 [Tecnología]
+LOCATION:FYCMA · Palacio de Ferias y Congresos\, Málaga\, España
+DESCRIPTION:Feria y congreso de transformación digital: IA\, datos\, ciber
+ seguridad\, cloud e IoT.\n\nWeb oficial: https://www.des-show.com/\nFecha 
+ comprobada en: https://des-show.com/
+URL:https://www.des-show.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vivatech-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:VivaTech 2027 [Tecnología]
+LOCATION:Paris Expo Porte de Versailles\, París\, Francia
+DESCRIPTION:El mayor evento europeo de startups y tecnología. El último d
+ ía suele estar abierto al público general.\n\nWeb oficial: https://vivat
+ ech.com/\nFecha comprobada en: https://vivatech.com/about
+URL:https://vivatech.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:websummit-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027 [Tecnología]
+LOCATION:MEO Arena y FIL\, Lisboa\, Portugal
+DESCRIPTION:Una de las mayores conferencias tecnológicas del mundo\, con u
+ nas 70.000 personas en 2026.\n\nWeb oficial: https://websummit.com/\nFecha
+  comprobada en: https://uctoday.com/events/web-summit-lisbon-2027
+URL:https://websummit.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:first-champ-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270502
+SUMMARY:FIRST Championship 2027 [Robótica]
+LOCATION:George R. Brown Convention Center\, Houston\, Estados Unidos
+DESCRIPTION:Final mundial de FIRST: FIRST LEGO League\, FIRST Tech Challeng
+ e y FIRST Robotics Competition.\n\nWeb oficial: https://www.firstinspires.
+ org/programs/first-championship\nFecha comprobada en: https://www.firstins
+ pires.org/community-blog/first-championship-updates-2025-beyond
+URL:https://www.firstinspires.org/programs/first-championship
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hack-nation-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Hack-Nation · 8th Global AI Hackathon [Hackatón]
+LOCATION:En línea y sedes internacionales\, En línea + sedes\, Global / e
+ n línea
+DESCRIPTION:Hackatón global de IA con premios y créditos de herramientas 
+ de IA.\n\nWeb oficial: https://hack-nation.ai/\nFecha comprobada en: https
+ ://hackernoon.com/12-hackathons-worth-your-fall-and-winter
+URL:https://hack-nation.ai/
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:devweek-hack-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270212
+SUMMARY:DeveloperWeek 2027 Hackathon [Hackatón]
+LOCATION:Santa Clara y en línea\, Santa Clara + en línea\, Estados Unidos
+DESCRIPTION:Hackatón largo (más de dos semanas) asociado a DeveloperWeek.
+  Inscripción gratuita en Devpost. Admite participantes internacionales.\n
+ \nWeb oficial: https://www.developerweek.com/\nFecha comprobada en: https:
+ //hackernoon.com/12-hackathons-worth-your-fall-and-winter
+URL:https://www.developerweek.com/
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cloudfest-hack-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:CloudFest Hackathon 2027 [Hackatón]
+LOCATION:Europa-Park\, Rust\, Alemania
+DESCRIPTION:Hackatón de código abierto de unas 110 personas\, con hotel y
+  comidas incluidos. El plazo para solicitar plaza cierra el 10 de enero de
+  2027.\n\nWeb oficial: https://www.cloudfest.com/hackathon\nFecha comproba
+ da en: https://pt.linkedin.com/in/bobwdunn
+URL:https://www.cloudfest.com/hackathon
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icra-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270529
+SUMMARY:ICRA 2027 · IEEE Robotics and Automation [Congreso]
+LOCATION:Coex\, Seúl\, Corea del Sur
+DESCRIPTION:El congreso de robótica más importante del IEEE. Incluye comp
+ eticiones de robots y talleres.\n\nWeb oficial: https://2027.ieee-icra.org
+ /\nFecha comprobada en: https://2027.ieee-icra.org/about/
+URL:https://2027.ieee-icra.org/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shell-global-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270126
+SUMMARY:Shell Eco-marathon · Global Championship 2027 [vehiculos]
+LOCATION:Lusail International Circuit\, Lusail\, Catar
+DESCRIPTION:Campeonato mundial de vehículos de máxima eficiencia energét
+ ica\, solo para los equipos invitados tras las competiciones regionales.\n
+ \nWeb oficial: https://www.shellecomarathon.com/\nFecha comprobada en: htt
+ ps://www.hs-offenburg.de/en/hochschule/news/article/team-schluckspecht-set
+ s-new-college-record-and-qualifies-for-the-world-championships
+URL:https://www.shellecomarathon.com/
+CATEGORIES:vehiculos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:erf-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:European Robotics Forum 2027 [Congreso]
+LOCATION:ICC Birmingham\, Birmingham\, Reino Unido
+DESCRIPTION:El gran encuentro europeo de robótica e IA\, con más de 1.500
+  personas de industria\, universidades y administración.\n\nWeb oficial: 
+ https://eu-robotics.net/\nFecha comprobada en: https://ifr.org/event/europ
+ ean-robotics-forum-2027
+URL:https://eu-robotics.net/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shell-us-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270411
+SUMMARY:Shell Eco-marathon Estados Unidos 2027 [vehiculos]
+LOCATION:Indianapolis Motor Speedway\, Indianápolis\, Estados Unidos
+DESCRIPTION:Mileage Challenge: recorrer una distancia gastando la menor ene
+ rgía posible con un vehículo diseñado por el equipo.\n\nWeb oficial: ht
+ tps://www.shellecomarathon.com/programme.html\nFecha comprobada en: https:
+ //www.shellecomarathon.com/programme.html
+URL:https://www.shellecomarathon.com/programme.html
+CATEGORIES:vehiculos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:herc-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:NASA Human Exploration Rover Challenge 2027 [Espacio]
+LOCATION:U.S. Space & Rocket Center\, Huntsville (Alabama)\, Estados Unidos
+DESCRIPTION:Reto de la NASA para diseñar y construir un rover de propulsi
+ ón humana. Abierto a universidades y centros de secundaria de cualquier p
+ aís.\n\nWeb oficial: https://www.nasa.gov/herc\nFecha comprobada en: http
+ s://www.nasa.gov/herc
+URL:https://www.nasa.gov/herc
+CATEGORIES:Espacio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:robofest-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270601
+SUMMARY:Robofest 2027 World Championship [Robótica]
+LOCATION:Kwangwoon University\, Seúl\, Corea del Sur
+DESCRIPTION:Mundial de Robofest\, el primero que se celebra fuera de Estado
+ s Unidos en sus 28 años de historia.\n\nWeb oficial: https://www.robofest
+ .net/\nFecha comprobada en: https://koreatimes.co.kr/southkorea/education/
+ 20260823/kwangwoon-university-to-host-robofest-2027-world-championship-may
+ -28-31
+URL:https://www.robofest.net/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shell-pl-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270613
+SUMMARY:Shell Eco-marathon Polonia 2027 (Europa y África) [vehiculos]
+LOCATION:Silesia Ring\, Kamień Śląski\, Polonia
+DESCRIPTION:La competición europea de Shell Eco-marathon: Mileage Challeng
+ e y prueba de conducción autónoma. En 2026 participaron 148 equipos de 2
+ 8 países.\n\nWeb oficial: https://www.shellecomarathon.com/programme.html
+ \nFecha comprobada en: https://www.shellecomarathon.com/programme.html
+URL:https://www.shellecomarathon.com/programme.html
+CATEGORIES:vehiculos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motostudent-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:MotoStudent 2027 [vehiculos]
+LOCATION:MotorLand Aragón\, Alcañiz (Teruel)\, España
+DESCRIPTION:Competición bienal en la que equipos universitarios diseñan y
+  construyen una moto de competición\, eléctrica o de combustión.\n\nWeb
+  oficial: https://www.motostudent.com/\nFecha comprobada en: https://soymo
+ tero.net/competicion/motostudent-2027-primeros-detalles/
+URL:https://www.motostudent.com/
+CATEGORIES:vehiculos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nhrl-mar-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NHRL Havoc Underground · Clasificatorio de marzo [Robótica]
+LOCATION:House of Havoc\, Norwalk (Connecticut)\, Estados Unidos
+DESCRIPTION:Torneo de la National Havoc Robot League\, la mayor liga de rob
+ ots de combate del mundo (3\, 12 y 30 lb). Desde 2027 la participación es
+  por solicitud y con plazas limitadas. Se puede ver gratis en YouTube.\n\n
+ Web oficial: https://www.nhrl.io/\nFecha comprobada en: https://www.nhrl.i
+ o/events
+URL:https://www.nhrl.io/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nhrl-apr-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:NHRL Havoc Underground · Clasificatorio de abril [Robótica]
+LOCATION:House of Havoc\, Norwalk (Connecticut)\, Estados Unidos
+DESCRIPTION:Segundo clasificatorio de la temporada 2027 de NHRL\, en su sed
+ e de Norwalk. Abierto al público y emitido gratis en YouTube.\n\nWeb ofic
+ ial: https://www.nhrl.io/\nFecha comprobada en: https://www.nhrl.io/events
+URL:https://www.nhrl.io/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nhrl-may-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NHRL Havoc Underground · Clasificatorio de mayo [Robótica]
+LOCATION:House of Havoc\, Norwalk (Connecticut)\, Estados Unidos
+DESCRIPTION:Tercer clasificatorio anunciado de la temporada 2027 de NHRL. E
+ l calendario de la segunda mitad del año aún no está publicado.\n\nWeb 
+ oficial: https://www.nhrl.io/\nFecha comprobada en: https://www.nhrl.io/ev
+ ents
+URL:https://www.nhrl.io/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roscon-kr-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:ROSCon Korea 2027 [Congreso]
+LOCATION:DGIST\, Daegu\, Corea del Sur
+DESCRIPTION:Conferencia coreana de ROS (Robot Operating System)\, en colabo
+ ración con la Open Source Robotics Foundation.\n\nWeb oficial: https://ro
+ scon.ros.org/kr/2027/\nFecha comprobada en: https://osralliance.org/?p=586
+ 2
+URL:https://roscon.ros.org/kr/2027/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bcn-hackathon-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:barcelonahackathon 2027 [Hackatón]
+LOCATION:Sede por anunciar en Barcelona\, Barcelona\, España
+DESCRIPTION:Hackatón de 48 horas\, de viernes a domingo\, para desarrollad
+ ores\, estudiantes y principiantes. Se puede ir solo o en equipo. La sede 
+ exacta aún no está anunciada.\n\nWeb oficial: https://www.barcelonahacka
+ thon.com/es/\nFecha comprobada en: https://www.barcelonahackathon.com/es/
+URL:https://www.barcelonahackathon.com/es/
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackuc3m-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
+SUMMARY:HackUC3M '27 [Hackatón]
+LOCATION:EPS · Campus de Leganés UC3M\, Leganés (Madrid)\, España
+DESCRIPTION:Hackatón de la Universidad Carlos III: unos 300 estudiantes en
+  equipos de 3 a 5 resuelven seis retos de empresas en dos días.\n\nWeb of
+ icial: https://hackuc3m.com/\nFecha comprobada en: https://hackuc3m.com/
+URL:https://hackuc3m.com/
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:urjc-hack-mar-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Hackathon URJC · Problemas reales de empresas (marzo) [Hackatón]
+LOCATION:Universidad Rey Juan Carlos\, Móstoles (Madrid)\, España
+DESCRIPTION:Para estudiantes de bachillerato y FP: proponer soluciones a re
+ tos de empresas del Vivero de Empresas de Móstoles. Hay otra fecha el 22 
+ de abril.\n\nWeb oficial: https://www.urjc.es/universidad/9268-hackathon-r
+ esolviendo-problemas-reales-de-empresas\nFecha comprobada en: https://www.
+ urjc.es/universidad/9268-hackathon-resolviendo-problemas-reales-de-empresa
+ s
+URL:https://www.urjc.es/universidad/9268-hackathon-resolviendo-problemas-re
+ ales-de-empresas
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:urjc-hack-abr-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Hackathon URJC · Problemas reales de empresas (abril) [Hackatón]
+LOCATION:Universidad Rey Juan Carlos\, Móstoles (Madrid)\, España
+DESCRIPTION:Segunda fecha del hackatón de la URJC para bachillerato y FP\,
+  con 30 plazas como máximo.\n\nWeb oficial: https://www.urjc.es/universid
+ ad/9268-hackathon-resolviendo-problemas-reales-de-empresas\nFecha comproba
+ da en: https://www.urjc.es/universidad/9268-hackathon-resolviendo-problema
+ s-reales-de-empresas
+URL:https://www.urjc.es/universidad/9268-hackathon-resolviendo-problemas-re
+ ales-de-empresas
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:emea-humanoid-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:EMEA Humanoid Robot Summit 2027 [Tecnología]
+LOCATION:Múnich\, Alemania
+DESCRIPTION:Segunda cumbre europea sobre robots humanoides\, organizada por
+  MassRobotics.\n\nWeb oficial: https://www.massrobotics.org/\nFecha compro
+ bada en: https://www.massrobotics.org/?p=10628
+URL:https://www.massrobotics.org/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:autonomous-sf-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:AUTONOMOUS · Robotics & Physical AI [Tecnología]
+LOCATION:Pier 27\, San Francisco\, Estados Unidos
+DESCRIPTION:Conferencia sobre robótica e IA física. Hay entradas con desc
+ uento para startups y universidades.\n\nWeb oficial: https://autonomousfut
+ ure.co/\nFecha comprobada en: https://discourse.openrobotics.org/t/autonom
+ ous-2027-robotics-physical-ai-conference-april-13-14-san-francisco/60554
+URL:https://autonomousfuture.co/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ethglobal-cannes-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:ETHGlobal Cannes 2027 [Hackatón]
+LOCATION:Cannes (junto a EthCC)\, Cannes\, Francia
+DESCRIPTION:Hackatón de Ethereum de tres días durante la conferencia EthC
+ C. Participación por solicitud\, con un depósito en ETH que se devuelve.
+ \n\nWeb oficial: https://ethglobal.com/\nFecha comprobada en: https://www.
+ opencurious.com/tech-events/ethglobal-cannes-2027
+URL:https://ethglobal.com/
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wceu-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:WordCamp Europe 2027 [Tecnología]
+LOCATION:FYCMA\, Málaga\, España
+DESCRIPTION:El mayor encuentro europeo de la comunidad WordPress.\n\nWeb of
+ icial: https://europe.wordcamp.org/2027/\nFecha comprobada en: https://eur
+ ope.wordcamp.org/2027/
+URL:https://europe.wordcamp.org/2027/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cansat-summit-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:CanSat Space Engineering Summit (ESA) [Espacio]
+LOCATION:ESA ESTEC\, Noordwijk\, Países Bajos
+DESCRIPTION:Encuentro de la ESA para los equipos ganadores de cada competic
+ ión nacional de CanSat.\n\nWeb oficial: https://cansat.esa.int/\nFecha co
+ mprobada en: https://cansat.esa.int/?p=985
+URL:https://cansat.esa.int/
+CATEGORIES:Espacio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ehw-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270726
+SUMMARY:European Hyperloop Week 2027 [vehiculos]
+LOCATION:Zúrich\, Suiza
+DESCRIPTION:Competición anual de equipos universitarios de hyperloop. La f
+ undaron cuatro equipos\, entre ellos Hyperloop UPV (Valencia).\n\nWeb ofic
+ ial: https://www.hyperloopweek.com/\nFecha comprobada en: https://www.hype
+ rloopweek.com/
+URL:https://www.hyperloopweek.com/
+CATEGORIES:vehiculos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fsg-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270816
+SUMMARY:Formula Student Germany 2027 [vehiculos]
+LOCATION:Hockenheimring\, Hockenheim\, Alemania
+DESCRIPTION:Una de las Formula Student más grandes del mundo\, con más de
+  3.000 estudiantes. El público puede entrar desde el 11 de agosto.\n\nWeb
+  oficial: https://www.formulastudent.de/\nFecha comprobada en: https://dev
+ 5.fs-g.org/fsg/visitors
+URL:https://www.formulastudent.de/
+CATEGORIES:vehiculos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bwsc-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270830
+SUMMARY:Bridgestone World Solar Challenge 2027 [vehiculos]
+LOCATION:Salida en Darwin\, llegada en Adelaida\, Darwin → Adelaida\, Aus
+ tralia
+DESCRIPTION:Carrera de 3.000 km a través de Australia con coches solares h
+ echos por estudiantes. En 2027 cumple 40 años.\n\nWeb oficial: https://wo
+ rldsolarchallenge.org/\nFecha comprobada en: https://worldsolarchallenge.o
+ rg/sitemap
+URL:https://worldsolarchallenge.org/
+CATEGORIES:vehiculos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iros-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20271002
+SUMMARY:IROS 2027 [Congreso]
+LOCATION:Fortezza da Basso\, Florencia\, Italia
+DESCRIPTION:Uno de los grandes congresos de investigación en robótica (IE
+ EE/RSJ)\, con talleres y exposición.\n\nWeb oficial: https://www.ieee-ras
+ .org/\nFecha comprobada en: https://www.beri.net/events/iros-2027
+URL:https://www.ieee-ras.org/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roscon-2027@radar-eventos-unimakers
+DTSTAMP:20261217T235231Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:ROSCon Global 2027 [Congreso]
+LOCATION:Cracovia\, Polonia
+DESCRIPTION:La conferencia mundial de desarrolladores de ROS (Robot Operati
+ ng System).\n\nWeb oficial: https://roscon.ros.org/\nFecha comprobada en: 
+ https://roscon.ros.org/2026/
+URL:https://roscon.ros.org/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

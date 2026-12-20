@@ -1,0 +1,25 @@
+# Regenera calendario.ics cada vez que cambia data/events.js,
+# para que quien se haya suscrito en Google Calendar reciba los cambios.
+name: Actualizar calendario.ics
+on:
+  push:
+    branches: [main]
+    paths: ["data/events.js", "tools/build-ics.mjs"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/build-ics.mjs
+      - name: Guardar calendario.ics si ha cambiado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898315+github-actions[bot]@users.noreply.github.com"
+          git add calendario.ics
+          git diff --cached --quiet || (git commit -m "Actualizar calendario.ics" && git push)

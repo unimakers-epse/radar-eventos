@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar de Eventos Tech</title>
+<meta name="claude:search" content="Mapa mundial y calendario de competiciones de robótica, hackatones, ferias de tecnología, concursos de cohetes y satélites y congresos. Se filtra por continente, país, tipo, mes, precio y público, y cada evento tiene una ficha con su web oficial y la fuente de la fecha. Parecido a una agenda o radar de eventos tech con mapa interactivo.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Mapa y calendario de competiciones de robótica, hackatones, eventos de tecnología y concursos aeroespaciales de todo el mundo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#" aria-label="Radar de eventos, inicio">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/><path d="M16 16 L27 9" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/><circle cx="22.5" cy="20.5" r="2.4" fill="var(--accent)"/></svg>
+      <span class="brand-tt"><span class="brand-t"><b>Radar</b> de eventos tech</span><span class="brand-by">por Uni-Makers EPSE</span></span>
+    </a>
+    <p class="brand-sub" id="headCount">Robótica · hackatones · tecnología · espacio</p>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Cambiar tema claro u oscuro" title="Tema">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="filters" aria-label="Filtros">
+  <div class="filters-in">
+    <div class="frow">
+      <div class="scope" role="group" aria-label="Ámbito">
+        <span class="flabel">Ámbito</span>
+        <select id="fCont" aria-label="Continente"></select>
+        <select id="fCountry" aria-label="País"></select>
+      </div>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="fText" type="search" placeholder="Buscar: sumo, cohetes, Madrid, IA…" aria-label="Buscar">
+      </label>
+    </div>
+    <div class="frow">
+      <div class="chips" id="fCats" role="group" aria-label="Tipo de evento"></div>
+      <button class="more-btn" id="moreBtn" type="button" aria-expanded="false" aria-controls="morePanel">Más filtros <span class="badge" id="moreCount" hidden>0</span></button>
+    </div>
+    <div class="more" id="morePanel" hidden>
+      <label class="fld"><span>Desde</span><select id="fFrom"></select></label>
+      <label class="fld"><span>Hasta</span><select id="fTo"></select></label>
+      <label class="fld"><span>Fecha</span>
+        <select id="fStatus"><option value="">Confirmadas y por confirmar</option><option value="confirmada">Solo con fecha confirmada</option><option value="estimada">Solo por confirmar (solo mes)</option></select></label>
+      <label class="fld"><span>Precio</span>
+        <select id="fCost"><option value="">Cualquiera</option><option value="gratis">Gratis</option><option value="pago">De pago</option><option value="variable">Varía según categoría</option></select></label>
+      <label class="fld"><span>Formato</span>
+        <select id="fFormat"><option value="">Cualquiera</option><option value="presencial">Presencial</option><option value="hibrido">Híbrido</option><option value="online">En línea</option></select></label>
+      <div class="fld wide"><span>Para quién</span><div class="chips small" id="fAud" role="group" aria-label="Público"></div></div>
+      <label class="check"><input type="checkbox" id="fPast" checked> Ocultar eventos que ya han pasado</label>
+      <button class="link-btn" id="clearBtn" type="button">Quitar todos los filtros</button>
+    </div>
+  </div>
+</section>
+
+<main class="app">
+  <aside class="listpane" id="listPane" aria-label="Eventos">
+    <div class="list-head">
+      <p id="resultCount" aria-live="polite">—</p>
+      <button class="export-btn" type="button">Exportar a Google Calendar</button>
+      <label class="sort">Ordenar <select id="fSort"><option value="date">por fecha</option><option value="name">por nombre</option><option value="country">por país</option></select></label>
+    </div>
+    <ol class="elist" id="eventList"></ol>
+  </aside>
+
+  <section class="viewpane">
+    <div class="tabs" role="tablist" aria-label="Vista">
+      <button role="tab" id="tabMap" aria-selected="true" data-view="map">Mapa</button>
+      <button role="tab" id="tabCal" aria-selected="false" data-view="cal">Calendario</button>
+      <button role="tab" id="tabList" aria-selected="false" data-view="list" class="only-mobile">Lista</button>
+    </div>
+    <div class="view" id="viewMap">
+      <div id="map" aria-label="Mapa de eventos"></div>
+      <div class="map-legend" id="mapLegend"></div>
+      <button class="map-note" id="mapNote" type="button" hidden></button>
+    </div>
+    <div class="view" id="viewCal" hidden>
+      <div class="cal-head">
+        <button class="icon-btn" id="calPrev" type="button" aria-label="Mes anterior">‹</button>
+        <h2 id="calTitle">—</h2>
+        <button class="icon-btn" id="calNext" type="button" aria-label="Mes siguiente">›</button>
+        <button class="link-btn" id="calToday" type="button">Hoy</button>
+        <button class="export-btn" type="button">Exportar a Google Calendar</button>
+      </div>
+      <div class="months" id="calMonths" role="group" aria-label="Meses"></div>
+      <div class="cal-tbd" id="calTbd"></div>
+      <div class="cal-grid" id="calGrid"></div>
+    </div>
+  </section>
+</main>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="detail" id="detail" role="dialog" aria-modal="false" aria-labelledby="dName" hidden>
+  <button class="icon-btn close" id="dClose" type="button" aria-label="Cerrar">×</button>
+  <div id="dBody"></div>
+</aside>
+
+<footer class="foot">
+  <div class="club">
+    <img class="logo-l" src="img/unimakers-claro.png" alt="Logo de Uni-Makers EPSE UMH" width="150">
+    <img class="logo-d" src="img/unimakers-oscuro.png" alt="Logo de Uni-Makers EPSE UMH" width="150">
+    <div>
+      <p class="club-t">Un proyecto de <b>Uni-Makers EPSE</b></p>
+      <p>Club de mecatrónica de la Escuela Politécnica Superior de Elche (UMH). Construimos robots, cohetes y satélites para competir dentro y fuera de España.</p>
+      <p><a href="https://www.instagram.com/unimakers_epse/" target="_blank" rel="noopener">Instagram @unimakers_epse</a> · ¿Falta un evento? Escríbenos y lo añadimos.</p>
+    </div>
+  </div>
+  <p><b>Ojo con las fechas:</b> las marcadas «por confirmar» solo indican el mes en que suele celebrarse el evento, según ediciones anteriores. Comprueba siempre la web oficial antes de inscribirte o viajar. Cada ficha enlaza la fuente consultada.</p>
+  <p>Datos revisados el 17 de diciembre de 2026 · Mapa: contornos de <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>, teselas © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> y <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a></p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>window.L || document.write('<link rel="stylesheet" href="js/vendor/leaflet.css"><script src="js/vendor/leaflet.js"><\/script>')</script>
+<script src="data/world.js"></script>
+<script src="data/events.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
