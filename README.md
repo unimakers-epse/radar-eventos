@@ -50,6 +50,6 @@ Google Calendar refresca las suscripciones cada varias horas, así que un cambio
 
 ## Créditos
 
-- Mapa: [Leaflet](https://leafletjs.com/) (licencia BSD-2, incluido en `js/vendor/`), contornos de países de [Natural Earth](https://www.naturalearthdata.com/) vía `world-atlas` (dominio público), teselas © OpenStreetMap y © CARTO.
+- Mapa: [Leaflet](https://leafletjs.com/) (licencia BSD-2, incluido en `js/vendor/`), contornos de países de [Natural Earth](https://www.naturalearthdata.com/) vía `world-atlas` (dominio público), teselas de Esri (World Light/Dark Gray Canvas; © Esri, HERE, Garmin, © OpenStreetMap). Se usan porque no necesitan clave.
 - Tipografías: Space Grotesk e Inter (Google Fonts).
 - Hecho por Uni-Makers EPSE. Datos revisados el 17 de diciembre de 2026.

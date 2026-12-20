@@ -231,14 +231,19 @@
     if (tilesOff) return;
     if (tiles) map.removeLayer(tiles);
     tileFails = 0;
-    tiles = L.tileLayer(`https://{s}.basemaps.cartocdn.com/${isDark() ? "dark_all" : "light_all"}/{z}/{x}/{y}{r}.png`, {
-      subdomains: "abcd", maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+    // Teselas de Esri (gris claro/oscuro): no piden clave. CARTO dejó de servir sin clave.
+    const esri = name => `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${name}/MapServer/tile/{z}/{y}/{x}`;
+    const base = isDark() ? "World_Dark_Gray_Base" : "World_Light_Gray_Base";
+    const ref = isDark() ? "World_Dark_Gray_Reference" : "World_Light_Gray_Reference";
+    tiles = L.layerGroup([
+      L.tileLayer(esri(base), { maxZoom: 16, attribution: 'Teselas &copy; <a href="https://www.esri.com/">Esri</a> &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap' }),
+      L.tileLayer(esri(ref), { maxZoom: 16, pane: "shadowPane" })
+    ]);
+    tiles.eachLayer(l => {
+      l.on("tileerror", () => { if (++tileFails >= 3 && !tilesOff) { tilesOff = true; map.removeLayer(tiles); worldLayer.setStyle(worldStyle); } });
+      l.on("tileload", () => worldLayer && worldLayer.setStyle(worldStyle));
     });
-    tiles.on("tileerror", () => { if (++tileFails >= 3 && !tilesOff) { tilesOff = true; map.removeLayer(tiles); worldLayer.setStyle(worldStyle); } });
-    tiles.on("tileload", () => worldLayer && worldLayer.setStyle(worldStyle));
     tiles.addTo(map);
-    tiles.bringToBack();
   }
   function refreshMapTheme() { if (!map) return; addTiles(); worldLayer.setStyle(worldStyle); renderMarkers(); }
   function renderMarkers(fit) {
