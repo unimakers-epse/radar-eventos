@@ -1,0 +1,234 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uni-Makers EPSE//Radar de eventos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar de eventos · Robótica
+X-WR-CALDESC:Solo eventos con día confirmado y plazos oficiales. Uni-Maker
+ s EPSE.
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:robolid-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270314
+SUMMARY:Robolid 2027 [Robótica]
+LOCATION:Ágora de IndUVa · Escuela de Ingenierías Industriales (UVa)\, V
+ alladolid\, España
+DESCRIPTION:Organizado por la Asociación de Microbótica de la UVa (AMUVa)
+ : velocistas\, minisumo\, robots de combate de 1 libra\, rastreadores y m
+ ás. Da plazas para el All Japan Robot-Sumo y RoboChallenge.\n\nWeb oficia
+ l: https://amuva.eii.uva.es/\nFecha comprobada en: https://amuva.eii.uva.e
+ s/
+URL:https://amuva.eii.uva.es/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vex-worlds-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270508
+SUMMARY:RECF World Championship 2027 [Robótica]
+LOCATION:St. Louis\, Estados Unidos
+DESCRIPTION:El mundial de robótica escolar y universitaria de la fundació
+ n RECF\, que hasta 2026 organizaba el VEX Worlds. Hay que clasificarse en 
+ torneos previos.\n\nWeb oficial: https://recf.org/recf-world-championship/
+ \nFecha comprobada en: https://recf.org/recf-world-championship/
+URL:https://recf.org/recf-world-championship/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:first-champ-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270502
+SUMMARY:FIRST Championship 2027 [Robótica]
+LOCATION:George R. Brown Convention Center\, Houston\, Estados Unidos
+DESCRIPTION:Final mundial de FIRST: FIRST LEGO League\, FIRST Tech Challeng
+ e y FIRST Robotics Competition.\n\nWeb oficial: https://www.firstinspires.
+ org/programs/first-championship\nFecha comprobada en: https://www.firstins
+ pires.org/community-blog/first-championship-updates-2025-beyond
+URL:https://www.firstinspires.org/programs/first-championship
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurobot-final-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270509
+SUMMARY:Eurobot · Final internacional 2027 [Robótica]
+LOCATION:Parc Expo Les Oudairies\, La Roche-sur-Yon\, Francia
+DESCRIPTION:Final internacional de Eurobot: robots autónomos con un reto n
+ uevo cada temporada.\n\nWeb oficial: https://www.eurobot.org/\nFecha compr
+ obada en: https://www.eurobot.org/events/
+URL:https://www.eurobot.org/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:robocup-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270622
+SUMMARY:RoboCup 2027 · Mundial [Robótica]
+LOCATION:NürnbergMesse\, Núremberg\, Alemania
+DESCRIPTION:El mundial de robótica autónoma: fútbol de robots\, rescate\
+ , @Home\, industria y RoboCupJunior.\n\nWeb oficial: https://2027.robocup.
+ org/\nFecha comprobada en: https://2027.robocup.org/
+URL:https://2027.robocup.org/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mate-rov-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270627
+SUMMARY:MATE ROV World Championship 2027 [Robótica]
+LOCATION:Weyerhaeuser King County Aquatic Center\, Federal Way (Washington)
+ \, Estados Unidos
+DESCRIPTION:Mundial de vehículos submarinos teledirigidos (ROV) para estud
+ iantes.\n\nWeb oficial: https://materovcompetition.org/\nFecha comprobada 
+ en: https://materovcompetition.org/world-championship
+URL:https://materovcompetition.org/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:robofest-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270601
+SUMMARY:Robofest 2027 World Championship [Robótica]
+LOCATION:Kwangwoon University\, Seúl\, Corea del Sur
+DESCRIPTION:Mundial de Robofest\, el primero que se celebra fuera de Estado
+ s Unidos en sus 28 años de historia.\n\nWeb oficial: https://www.robofest
+ .net/\nFecha comprobada en: https://koreatimes.co.kr/southkorea/education/
+ 20260823/kwangwoon-university-to-host-robofest-2027-world-championship-may
+ -28-31
+URL:https://www.robofest.net/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nhrl-mar-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NHRL Havoc Underground · Clasificatorio de marzo [Robótica]
+LOCATION:House of Havoc\, Norwalk (Connecticut)\, Estados Unidos
+DESCRIPTION:Torneo de la National Havoc Robot League\, la mayor liga de rob
+ ots de combate del mundo (3\, 12 y 30 lb). Desde 2027 la participación es
+  por solicitud y con plazas limitadas. Se puede ver gratis en YouTube.\n\n
+ Web oficial: https://www.nhrl.io/\nFecha comprobada en: https://www.nhrl.i
+ o/events
+URL:https://www.nhrl.io/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nhrl-apr-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:NHRL Havoc Underground · Clasificatorio de abril [Robótica]
+LOCATION:House of Havoc\, Norwalk (Connecticut)\, Estados Unidos
+DESCRIPTION:Segundo clasificatorio de la temporada 2027 de NHRL\, en su sed
+ e de Norwalk. Abierto al público y emitido gratis en YouTube.\n\nWeb ofic
+ ial: https://www.nhrl.io/\nFecha comprobada en: https://www.nhrl.io/events
+URL:https://www.nhrl.io/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nhrl-may-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NHRL Havoc Underground · Clasificatorio de mayo [Robótica]
+LOCATION:House of Havoc\, Norwalk (Connecticut)\, Estados Unidos
+DESCRIPTION:Tercer clasificatorio anunciado de la temporada 2027 de NHRL. E
+ l calendario de la segunda mitad del año aún no está publicado.\n\nWeb 
+ oficial: https://www.nhrl.io/\nFecha comprobada en: https://www.nhrl.io/ev
+ ents
+URL:https://www.nhrl.io/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roboparty-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:RoboParty 2027 [Robótica]
+LOCATION:Pabellón de la Universidade do Minho\, Guimarães\, Portugal
+DESCRIPTION:Tres días de robótica educativa en la Universidade do Minho: 
+ los equipos montan y programan su robot y compiten con él.\n\nWeb oficial
+ : https://www.roboparty.org/\nFecha comprobada en: https://maisguimaraes.p
+ t/roboparty-celebra-20-anos-em-2027-com-nova-edicao-em-guimaraes/
+URL:https://www.roboparty.org/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fnr-portugal-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270425
+SUMMARY:Festival Nacional de Robótica · RoboCup Portugal Open [Robótica]
+LOCATION:Mercado Municipal de Felgueiras\, Felgueiras\, Portugal
+DESCRIPTION:Festival portugués de robótica con las ligas de RoboCup y Rob
+ oCupJunior.\n\nWeb oficial: https://www.festivalnacionalrobotica.pt/\nFech
+ a comprobada en: https://festivalnacionalrobotica.pt/2027
+URL:https://www.festivalnacionalrobotica.pt/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vex-worlds-vegas-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270501
+SUMMARY:VEX Robotics World Championship 2027 [Robótica]
+LOCATION:Las Vegas Convention Center\, Las Vegas\, Estados Unidos
+DESCRIPTION:El mundial de robótica VEX\, por primera vez en Las Vegas. Hay
+  que clasificarse en torneos previos.\n\nWeb oficial: https://vexmn.com/wo
+ rld-championship-info/\nFecha comprobada en: https://vexmn.com/world-champ
+ ionship-info/
+URL:https://vexmn.com/world-championship-info/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurobot-spain-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo: Eurobot Spain 2027
+DESCRIPTION:Inscripción de equipos\n\nWeb oficial: https://www.eurobot.es/
+ \nPlazo comprobado en: https://www.eurobot.es/abrimos-las-inscripciones-pa
+ ra-eurobot-spain-2027/
+URL:https://www.eurobot.es/
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fnr-portugal-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Plazo: Festival Nacional de Robótica · RoboCup Portugal Open
+DESCRIPTION:Inscripción de equipos. Hasta el 5 de febrero la cuota sube un
+  10 %\; después\, un 20 %.\n\nWeb oficial: https://www.festivalnacionalro
+ botica.pt/\nPlazo comprobado en: https://www.festivalnacionalrobotica.pt/e
+ n/2027/inscricoes
+URL:https://www.festivalnacionalrobotica.pt/
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

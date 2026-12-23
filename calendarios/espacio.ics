@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uni-Makers EPSE//Radar de eventos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar de eventos · Espacio
+X-WR-CALDESC:Solo eventos con día confirmado y plazos oficiales. Uni-Maker
+ s EPSE.
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:irec-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270620
+SUMMARY:IREC · Intercollegiate Rocket Engineering Competition [Espacio]
+LOCATION:Horseshoe Pavilion\, Midland (Texas)\, Estados Unidos
+DESCRIPTION:La mayor competición universitaria de cohetes del mundo\, con 
+ lanzamientos de hasta 45.000 pies.\n\nWeb oficial: https://www.soundingroc
+ ket.org/\nFecha comprobada en: https://spacejobs.now/learn/student-space-a
+ nd-rocketry-competitions-2027
+URL:https://www.soundingrocket.org/
+CATEGORIES:Espacio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:herc-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:NASA Human Exploration Rover Challenge 2027 [Espacio]
+LOCATION:U.S. Space & Rocket Center\, Huntsville (Alabama)\, Estados Unidos
+DESCRIPTION:Reto de la NASA para diseñar y construir un rover de propulsi
+ ón humana. Abierto a universidades y centros de secundaria de cualquier p
+ aís.\n\nWeb oficial: https://www.nasa.gov/herc\nFecha comprobada en: http
+ s://www.nasa.gov/herc
+URL:https://www.nasa.gov/herc
+CATEGORIES:Espacio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:urc-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:University Rover Challenge 2027 [Espacio]
+LOCATION:Mars Desert Research Station\, Hanksville (Utah)\, Estados Unidos
+DESCRIPTION:La competición de rovers marcianos de la Mars Society. Hay una
+  fase previa con informe técnico y solo los mejores equipos van a la fina
+ l.\n\nWeb oficial: https://urc.marssociety.org/\nFecha comprobada en: http
+ s://urc.marssociety.org/
+URL:https://urc.marssociety.org/
+CATEGORIES:Espacio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cansat-summit-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:CanSat Space Engineering Summit (ESA) [Espacio]
+LOCATION:ESA ESTEC\, Noordwijk\, Países Bajos
+DESCRIPTION:Encuentro de la ESA para los equipos ganadores de cada competic
+ ión nacional de CanSat.\n\nWeb oficial: https://cansat.esa.int/\nFecha co
+ mprobada en: https://cansat.esa.int/?p=985
+URL:https://cansat.esa.int/
+CATEGORIES:Espacio
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

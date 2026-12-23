@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uni-Makers EPSE//Radar de eventos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar de eventos · Plazos
+X-WR-CALDESC:Plazos de inscripción oficiales. Uni-Makers EPSE.
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:eurobot-spain-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo: Eurobot Spain 2027
+DESCRIPTION:Inscripción de equipos\n\nWeb oficial: https://www.eurobot.es/
+ \nPlazo comprobado en: https://www.eurobot.es/abrimos-las-inscripciones-pa
+ ra-eurobot-spain-2027/
+URL:https://www.eurobot.es/
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fss-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Plazo: Formula Student Spain 2027
+DESCRIPTION:Quiz de acceso (11:00). El quiz en línea decide qué equipos c
+ onsiguen plaza.\n\nWeb oficial: https://www.formulastudent.es/\nPlazo comp
+ robado en: https://www.formulastudent.es/noticeboard
+URL:https://www.formulastudent.es/
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fnr-portugal-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Plazo: Festival Nacional de Robótica · RoboCup Portugal Open
+DESCRIPTION:Inscripción de equipos. Hasta el 5 de febrero la cuota sube un
+  10 %\; después\, un 20 %.\n\nWeb oficial: https://www.festivalnacionalro
+ botica.pt/\nPlazo comprobado en: https://www.festivalnacionalrobotica.pt/e
+ n/2027/inscricoes
+URL:https://www.festivalnacionalrobotica.pt/
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fs-uk-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Plazo: Formula Student UK 2027
+DESCRIPTION:Pago de la cuota de los equipos inscritos\n\nWeb oficial: https
+ ://www.imeche.org/events/formula-student\nPlazo comprobado en: https://ime
+ che-formula-student-2027.eventsairsite.com/key-dates
+URL:https://www.imeche.org/events/formula-student
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ggj-madrid-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo: Global Game Jam 2027 · Madrid (UCM)
+DESCRIPTION:Inscripción\n\nWeb oficial: https://todothon.es/evento/global-
+ game-jam-2027-sede-de-la-universidad-complutense-de-madrid\nPlazo comproba
+ do en: https://todothon.es/evento/global-game-jam-2027-sede-de-la-universi
+ dad-complutense-de-madrid
+URL:https://todothon.es/evento/global-game-jam-2027-sede-de-la-universidad-
+ complutense-de-madrid
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

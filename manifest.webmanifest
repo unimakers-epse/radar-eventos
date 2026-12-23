@@ -1,0 +1,22 @@
+{
+  "name": "Radar de eventos · Uni-Makers EPSE",
+  "short_name": "Radar",
+  "description": "Competiciones de robótica, hackatones, cohetes, satélites y ferias de tecnología, con sus fechas y plazos.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07080b",
+  "theme_color": "#0f1217",
+  "icons": [
+    { "src": "img/icono.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "img/icono-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "img/icono-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "img/icono-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Plazos abiertos", "url": "./?modo=plazos" },
+    { "name": "Calendario", "url": "./?vista=cal" }
+  ]
+}

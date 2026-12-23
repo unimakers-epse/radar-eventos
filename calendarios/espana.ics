@@ -1,0 +1,310 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uni-Makers EPSE//Radar de eventos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar de eventos · España
+X-WR-CALDESC:Solo eventos con día confirmado y plazos oficiales. Uni-Maker
+ s EPSE.
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ise-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+SUMMARY:ISE 2027 · Integrated Systems Europe [Tecnología]
+LOCATION:Fira de Barcelona Gran Via y Montjuïc\, Barcelona\, España
+DESCRIPTION:Feria mundial de audiovisuales e integración de sistemas: dom
+ ótica\, control\, IoT y edificios inteligentes.\n\nWeb oficial: https://w
+ ww.iseurope.org/\nFecha comprobada en: https://www.residentialsystems.com/
+ events/ise/registration-opens-for-ise-2027
+URL:https://www.iseurope.org/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027 [Tecnología]
+LOCATION:Fira Gran Via\, Barcelona\, España
+DESCRIPTION:El gran congreso mundial de conectividad: 5G/6G\, IA\, disposit
+ ivos y telecomunicaciones.\n\nWeb oficial: https://www.mwcbarcelona.com/\n
+ Fecha comprobada en: https://www.gsma.com/about-us/regions/eurasia/gsma_ev
+ ents/test-2/
+URL:https://www.mwcbarcelona.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4yfn-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:4YFN 2027 (Four Years From Now) [Tecnología]
+LOCATION:Fira Gran Via\, Barcelona\, España
+DESCRIPTION:Evento de startups e inversión que acompaña al MWC. Buen siti
+ o para proyectos de estudiantes con vocación de empresa.\n\nWeb oficial: 
+ https://www.4yfn.com/\nFecha comprobada en: https://www.4yfn.com/
+URL:https://www.4yfn.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:advanced-factories-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Advanced Factories 2027 [Tecnología]
+LOCATION:Fira Gran Via\, Barcelona\, España
+DESCRIPTION:Feria de automatización industrial\, robótica e industria 4.0
+ .\n\nWeb oficial: https://www.advancedfactories.com/\nFecha comprobada en:
+  https://www.advancedfactories.com/agenda-2027/
+URL:https://www.advancedfactories.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-summit-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:South Summit Madrid 2027 [Tecnología]
+LOCATION:Zona de las Cinco Torres (sede nueva)\, Madrid\, España
+DESCRIPTION:Gran encuentro de startups\, inversores y empresas del sur de E
+ uropa. Concurso de startups y programa de estudiantes.\n\nWeb oficial: htt
+ ps://www.southsummit.io/madrid/\nFecha comprobada en: https://www.opencuri
+ ous.com/tech-events/south-summit-madrid-2027
+URL:https://www.southsummit.io/madrid/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:des-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:DES · Digital Enterprise Show 2027 [Tecnología]
+LOCATION:FYCMA · Palacio de Ferias y Congresos\, Málaga\, España
+DESCRIPTION:Feria y congreso de transformación digital: IA\, datos\, ciber
+ seguridad\, cloud e IoT.\n\nWeb oficial: https://www.des-show.com/\nFecha 
+ comprobada en: https://des-show.com/
+URL:https://www.des-show.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:robolid-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270314
+SUMMARY:Robolid 2027 [Robótica]
+LOCATION:Ágora de IndUVa · Escuela de Ingenierías Industriales (UVa)\, V
+ alladolid\, España
+DESCRIPTION:Organizado por la Asociación de Microbótica de la UVa (AMUVa)
+ : velocistas\, minisumo\, robots de combate de 1 libra\, rastreadores y m
+ ás. Da plazas para el All Japan Robot-Sumo y RoboChallenge.\n\nWeb oficia
+ l: https://amuva.eii.uva.es/\nFecha comprobada en: https://amuva.eii.uva.e
+ s/
+URL:https://amuva.eii.uva.es/
+CATEGORIES:Robótica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackudc-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:HackUDC 2027 [Hackatón]
+LOCATION:Facultad de Informática · UDC (Elviña)\, A Coruña\, España
+DESCRIPTION:Hackatón de código abierto de 36 horas organizado por GPUL. G
+ ratis\, con comida incluida\; más de 400 participantes.\n\nWeb oficial: h
+ ttps://hackudc.com/\nFecha comprobada en: https://hackudc.com/
+URL:https://hackudc.com/
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fss-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270808
+SUMMARY:Formula Student Spain 2027 [Vehículos]
+LOCATION:Circuit de Barcelona-Catalunya\, Montmeló (Barcelona)\, España
+DESCRIPTION:Competición de monoplazas diseñados y construidos por equipos
+  universitarios (combustión\, eléctrico y conducción autónoma). La ent
+ rada del público es gratuita.\n\nWeb oficial: https://www.formulastudent.
+ es/\nFecha comprobada en: https://www.formulastudent.es/noticeboard
+URL:https://www.formulastudent.es/
+CATEGORIES:Vehículos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motostudent-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:MotoStudent 2027 [Vehículos]
+LOCATION:MotorLand Aragón\, Alcañiz (Teruel)\, España
+DESCRIPTION:Competición bienal en la que equipos universitarios diseñan y
+  construyen una moto de competición\, eléctrica o de combustión.\n\nWeb
+  oficial: https://www.motostudent.com/\nFecha comprobada en: https://soymo
+ tero.net/competicion/motostudent-2027-primeros-detalles/
+URL:https://www.motostudent.com/
+CATEGORIES:Vehículos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bcn-hackathon-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:barcelonahackathon 2027 [Hackatón]
+LOCATION:Sede por anunciar en Barcelona\, Barcelona\, España
+DESCRIPTION:Hackatón de 48 horas\, de viernes a domingo\, para desarrollad
+ ores\, estudiantes y principiantes. Se puede ir solo o en equipo. La sede 
+ exacta aún no está anunciada.\n\nWeb oficial: https://www.barcelonahacka
+ thon.com/es/\nFecha comprobada en: https://www.barcelonahackathon.com/es/
+URL:https://www.barcelonahackathon.com/es/
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackuc3m-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
+SUMMARY:HackUC3M '27 [Hackatón]
+LOCATION:EPS · Campus de Leganés UC3M\, Leganés (Madrid)\, España
+DESCRIPTION:Hackatón de la Universidad Carlos III: unos 300 estudiantes en
+  equipos de 3 a 5 resuelven seis retos de empresas en dos días.\n\nWeb of
+ icial: https://hackuc3m.com/\nFecha comprobada en: https://hackuc3m.com/
+URL:https://hackuc3m.com/
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:urjc-hack-mar-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Hackathon URJC · Problemas reales de empresas (marzo) [Hackatón]
+LOCATION:Universidad Rey Juan Carlos\, Móstoles (Madrid)\, España
+DESCRIPTION:Para estudiantes de bachillerato y FP: proponer soluciones a re
+ tos de empresas del Vivero de Empresas de Móstoles. Hay otra fecha el 22 
+ de abril.\n\nWeb oficial: https://www.urjc.es/universidad/9268-hackathon-r
+ esolviendo-problemas-reales-de-empresas\nFecha comprobada en: https://www.
+ urjc.es/universidad/9268-hackathon-resolviendo-problemas-reales-de-empresa
+ s
+URL:https://www.urjc.es/universidad/9268-hackathon-resolviendo-problemas-re
+ ales-de-empresas
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:urjc-hack-abr-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Hackathon URJC · Problemas reales de empresas (abril) [Hackatón]
+LOCATION:Universidad Rey Juan Carlos\, Móstoles (Madrid)\, España
+DESCRIPTION:Segunda fecha del hackatón de la URJC para bachillerato y FP\,
+  con 30 plazas como máximo.\n\nWeb oficial: https://www.urjc.es/universid
+ ad/9268-hackathon-resolviendo-problemas-reales-de-empresas\nFecha comproba
+ da en: https://www.urjc.es/universidad/9268-hackathon-resolviendo-problema
+ s-reales-de-empresas
+URL:https://www.urjc.es/universidad/9268-hackathon-resolviendo-problemas-re
+ ales-de-empresas
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wceu-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:WordCamp Europe 2027 [Tecnología]
+LOCATION:FYCMA\, Málaga\, España
+DESCRIPTION:El mayor encuentro europeo de la comunidad WordPress.\n\nWeb of
+ icial: https://europe.wordcamp.org/2027/\nFecha comprobada en: https://eur
+ ope.wordcamp.org/2027/
+URL:https://europe.wordcamp.org/2027/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ggj-madrid-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Global Game Jam 2027 · Madrid (UCM) [Hackatón]
+LOCATION:Biblioteca María Zambrano (UCM)\, Madrid\, España
+DESCRIPTION:Sede de la Complutense de la Global Game Jam: un fin de semana 
+ para crear un videojuego en equipo a partir de un tema sorpresa.\n\nWeb of
+ icial: https://todothon.es/evento/global-game-jam-2027-sede-de-la-universi
+ dad-complutense-de-madrid\nFecha comprobada en: https://todothon.es/evento
+ /global-game-jam-2027-sede-de-la-universidad-complutense-de-madrid
+URL:https://todothon.es/evento/global-game-jam-2027-sede-de-la-universidad-
+ complutense-de-madrid
+CATEGORIES:Hackatón
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacken-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270404
+SUMMARY:Hackén 2027 [Tecnología]
+LOCATION:IFEJA · Palacio de Ferias y Congresos\, Jaén\, España
+DESCRIPTION:Congreso nacional de ciberseguridad en Jaén\, para estudiantes
+  y profesionales\, con ponencias y talleres. Entradas desde 30 €.\n\nWeb
+  oficial: https://hacken.es/\nFecha comprobada en: https://hacken.es/
+URL:https://hacken.es/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurobot-spain-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo: Eurobot Spain 2027
+DESCRIPTION:Inscripción de equipos\n\nWeb oficial: https://www.eurobot.es/
+ \nPlazo comprobado en: https://www.eurobot.es/abrimos-las-inscripciones-pa
+ ra-eurobot-spain-2027/
+URL:https://www.eurobot.es/
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fss-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Plazo: Formula Student Spain 2027
+DESCRIPTION:Quiz de acceso (11:00). El quiz en línea decide qué equipos c
+ onsiguen plaza.\n\nWeb oficial: https://www.formulastudent.es/\nPlazo comp
+ robado en: https://www.formulastudent.es/noticeboard
+URL:https://www.formulastudent.es/
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ggj-madrid-2027-plazo@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo: Global Game Jam 2027 · Madrid (UCM)
+DESCRIPTION:Inscripción\n\nWeb oficial: https://todothon.es/evento/global-
+ game-jam-2027-sede-de-la-universidad-complutense-de-madrid\nPlazo comproba
+ do en: https://todothon.es/evento/global-game-jam-2027-sede-de-la-universi
+ dad-complutense-de-madrid
+URL:https://todothon.es/evento/global-game-jam-2027-sede-de-la-universidad-
+ complutense-de-madrid
+CATEGORIES:Plazo de inscripción
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

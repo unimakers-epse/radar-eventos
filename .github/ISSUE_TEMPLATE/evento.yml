@@ -1,0 +1,51 @@
+name: Proponer un evento
+description: Una competición, un hackatón, una feria o un congreso que falta en el radar
+title: "Evento: "
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre del evento
+      placeholder: Robolid 2027
+    validations:
+      required: true
+  - type: input
+    id: web
+    attributes:
+      label: Web oficial
+      description: La página donde se ve la fecha.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [Robótica, Hackatón, Espacio, Vehículos, Tecnología, Congreso]
+    validations:
+      required: true
+  - type: input
+    id: lugar
+    attributes:
+      label: Ciudad y país
+      placeholder: Valladolid, España (o «en línea»)
+    validations:
+      required: true
+  - type: input
+    id: fecha
+    attributes:
+      label: Fecha
+      description: Si aún no hay día oficial, basta con el mes.
+      placeholder: 12 y 13 de marzo de 2027
+    validations:
+      required: true
+  - type: input
+    id: plazo
+    attributes:
+      label: Último día para apuntarse
+      description: Solo si lo publica la organización.
+  - type: textarea
+    id: detalles
+    attributes:
+      label: Algo más que debamos saber
+      description: Precio, quién puede participar, categorías…

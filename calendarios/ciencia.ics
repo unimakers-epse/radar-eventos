@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uni-Makers EPSE//Radar de eventos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar de eventos · Congreso
+X-WR-CALDESC:Solo eventos con día confirmado y plazos oficiales. Uni-Maker
+ s EPSE.
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:icra-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270529
+SUMMARY:ICRA 2027 · IEEE Robotics and Automation [Congreso]
+LOCATION:Coex\, Seúl\, Corea del Sur
+DESCRIPTION:El congreso de robótica más importante del IEEE. Incluye comp
+ eticiones de robots y talleres.\n\nWeb oficial: https://2027.ieee-icra.org
+ /\nFecha comprobada en: https://2027.ieee-icra.org/about/
+URL:https://2027.ieee-icra.org/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:erf-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:European Robotics Forum 2027 [Congreso]
+LOCATION:ICC Birmingham\, Birmingham\, Reino Unido
+DESCRIPTION:El gran encuentro europeo de robótica e IA\, con más de 1.500
+  personas de industria\, universidades y administración.\n\nWeb oficial: 
+ https://eu-robotics.net/\nFecha comprobada en: https://ifr.org/event/europ
+ ean-robotics-forum-2027
+URL:https://eu-robotics.net/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roscon-kr-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:ROSCon Korea 2027 [Congreso]
+LOCATION:DGIST\, Daegu\, Corea del Sur
+DESCRIPTION:Conferencia coreana de ROS (Robot Operating System)\, en colabo
+ ración con la Open Source Robotics Foundation.\n\nWeb oficial: https://ro
+ scon.ros.org/kr/2027/\nFecha comprobada en: https://osralliance.org/?p=586
+ 2
+URL:https://roscon.ros.org/kr/2027/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iros-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20271002
+SUMMARY:IROS 2027 [Congreso]
+LOCATION:Fortezza da Basso\, Florencia\, Italia
+DESCRIPTION:Uno de los grandes congresos de investigación en robótica (IE
+ EE/RSJ)\, con talleres y exposición.\n\nWeb oficial: https://www.ieee-ras
+ .org/\nFecha comprobada en: https://www.beri.net/events/iros-2027
+URL:https://www.ieee-ras.org/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:roscon-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:ROSCon Global 2027 [Congreso]
+LOCATION:Cracovia\, Polonia
+DESCRIPTION:La conferencia mundial de desarrolladores de ROS (Robot Operati
+ ng System).\n\nWeb oficial: https://roscon.ros.org/\nFecha comprobada en: 
+ https://roscon.ros.org/2026/
+URL:https://roscon.ros.org/
+CATEGORIES:Congreso
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

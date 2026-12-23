@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uni-Makers EPSE//Radar de eventos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar de eventos · Tecnología
+X-WR-CALDESC:Solo eventos con día confirmado y plazos oficiales. Uni-Maker
+ s EPSE.
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ces-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027 [Tecnología]
+LOCATION:Las Vegas Convention Center y otras sedes\, Las Vegas\, Estados Un
+ idos
+DESCRIPTION:La mayor feria de electrónica de consumo del mundo: IA\, robó
+ tica\, movilidad y dispositivos. Solo para profesionales del sector (mayor
+ es de 18).\n\nWeb oficial: https://www.ces.tech/\nFecha comprobada en: htt
+ ps://www.ces.tech/About-CES.aspx
+URL:https://www.ces.tech/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ise-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+SUMMARY:ISE 2027 · Integrated Systems Europe [Tecnología]
+LOCATION:Fira de Barcelona Gran Via y Montjuïc\, Barcelona\, España
+DESCRIPTION:Feria mundial de audiovisuales e integración de sistemas: dom
+ ótica\, control\, IoT y edificios inteligentes.\n\nWeb oficial: https://w
+ ww.iseurope.org/\nFecha comprobada en: https://www.residentialsystems.com/
+ events/ise/registration-opens-for-ise-2027
+URL:https://www.iseurope.org/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027 [Tecnología]
+LOCATION:Fira Gran Via\, Barcelona\, España
+DESCRIPTION:El gran congreso mundial de conectividad: 5G/6G\, IA\, disposit
+ ivos y telecomunicaciones.\n\nWeb oficial: https://www.mwcbarcelona.com/\n
+ Fecha comprobada en: https://www.gsma.com/about-us/regions/eurasia/gsma_ev
+ ents/test-2/
+URL:https://www.mwcbarcelona.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4yfn-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:4YFN 2027 (Four Years From Now) [Tecnología]
+LOCATION:Fira Gran Via\, Barcelona\, España
+DESCRIPTION:Evento de startups e inversión que acompaña al MWC. Buen siti
+ o para proyectos de estudiantes con vocación de empresa.\n\nWeb oficial: 
+ https://www.4yfn.com/\nFecha comprobada en: https://www.4yfn.com/
+URL:https://www.4yfn.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hannover-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:Hannover Messe 2027 [Tecnología]
+LOCATION:Messegelände Hannover\, Hannover\, Alemania
+DESCRIPTION:La feria industrial más importante del mundo: automatización\
+ , robótica industrial\, energía y digitalización. España es el país s
+ ocio de 2027.\n\nWeb oficial: https://www.hannovermesse.de/en/\nFecha comp
+ robada en: https://www.hannovermesse.de/en/for-visitors/opening-hours/
+URL:https://www.hannovermesse.de/en/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:advanced-factories-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Advanced Factories 2027 [Tecnología]
+LOCATION:Fira Gran Via\, Barcelona\, España
+DESCRIPTION:Feria de automatización industrial\, robótica e industria 4.0
+ .\n\nWeb oficial: https://www.advancedfactories.com/\nFecha comprobada en:
+  https://www.advancedfactories.com/agenda-2027/
+URL:https://www.advancedfactories.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-summit-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:South Summit Madrid 2027 [Tecnología]
+LOCATION:Zona de las Cinco Torres (sede nueva)\, Madrid\, España
+DESCRIPTION:Gran encuentro de startups\, inversores y empresas del sur de E
+ uropa. Concurso de startups y programa de estudiantes.\n\nWeb oficial: htt
+ ps://www.southsummit.io/madrid/\nFecha comprobada en: https://www.opencuri
+ ous.com/tech-events/south-summit-madrid-2027
+URL:https://www.southsummit.io/madrid/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:computex-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:COMPUTEX 2027 [Tecnología]
+LOCATION:Nangang Exhibition Center\, Taipéi\, Taiwán
+DESCRIPTION:Feria de hardware\, chips\, IA y PC más importante de Asia.\n\
+ nWeb oficial: https://www.computextaipei.com.tw/\nFecha comprobada en: htt
+ ps://cna.com.tw/news/afe/202609220199.aspx
+URL:https://www.computextaipei.com.tw/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:des-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:DES · Digital Enterprise Show 2027 [Tecnología]
+LOCATION:FYCMA · Palacio de Ferias y Congresos\, Málaga\, España
+DESCRIPTION:Feria y congreso de transformación digital: IA\, datos\, ciber
+ seguridad\, cloud e IoT.\n\nWeb oficial: https://www.des-show.com/\nFecha 
+ comprobada en: https://des-show.com/
+URL:https://www.des-show.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vivatech-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:VivaTech 2027 [Tecnología]
+LOCATION:Paris Expo Porte de Versailles\, París\, Francia
+DESCRIPTION:El mayor evento europeo de startups y tecnología. El último d
+ ía suele estar abierto al público general.\n\nWeb oficial: https://vivat
+ ech.com/\nFecha comprobada en: https://vivatech.com/about
+URL:https://vivatech.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:automatica-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:automatica 2027 [Tecnología]
+LOCATION:Messe München\, Múnich\, Alemania
+DESCRIPTION:Feria líder de robótica\, automatización inteligente y visi
+ ón artificial.\n\nWeb oficial: https://automatica-munich.com/\nFecha comp
+ robada en: https://automatica-munich.com/en/trade-fair/plan-your-visit/ope
+ ning-hours/
+URL:https://automatica-munich.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:websummit-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027 [Tecnología]
+LOCATION:MEO Arena y FIL\, Lisboa\, Portugal
+DESCRIPTION:Una de las mayores conferencias tecnológicas del mundo\, con u
+ nas 70.000 personas en 2026.\n\nWeb oficial: https://websummit.com/\nFecha
+  comprobada en: https://uctoday.com/events/web-summit-lisbon-2027
+URL:https://websummit.com/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:emea-humanoid-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:EMEA Humanoid Robot Summit 2027 [Tecnología]
+LOCATION:Múnich\, Alemania
+DESCRIPTION:Segunda cumbre europea sobre robots humanoides\, organizada por
+  MassRobotics.\n\nWeb oficial: https://www.massrobotics.org/\nFecha compro
+ bada en: https://www.massrobotics.org/?p=10628
+URL:https://www.massrobotics.org/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:autonomous-sf-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:AUTONOMOUS · Robotics & Physical AI [Tecnología]
+LOCATION:Pier 27\, San Francisco\, Estados Unidos
+DESCRIPTION:Conferencia sobre robótica e IA física. Hay entradas con desc
+ uento para startups y universidades.\n\nWeb oficial: https://autonomousfut
+ ure.co/\nFecha comprobada en: https://discourse.openrobotics.org/t/autonom
+ ous-2027-robotics-physical-ai-conference-april-13-14-san-francisco/60554
+URL:https://autonomousfuture.co/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wceu-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:WordCamp Europe 2027 [Tecnología]
+LOCATION:FYCMA\, Málaga\, España
+DESCRIPTION:El mayor encuentro europeo de la comunidad WordPress.\n\nWeb of
+ icial: https://europe.wordcamp.org/2027/\nFecha comprobada en: https://eur
+ ope.wordcamp.org/2027/
+URL:https://europe.wordcamp.org/2027/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacken-2027@radar-eventos-unimakers
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270404
+SUMMARY:Hackén 2027 [Tecnología]
+LOCATION:IFEJA · Palacio de Ferias y Congresos\, Jaén\, España
+DESCRIPTION:Congreso nacional de ciberseguridad en Jaén\, para estudiantes
+  y profesionales\, con ponencias y talleres. Entradas desde 30 €.\n\nWeb
+  oficial: https://hacken.es/\nFecha comprobada en: https://hacken.es/
+URL:https://hacken.es/
+CATEGORIES:Tecnología
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

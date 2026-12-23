@@ -1,16 +1,23 @@
-# Radar de eventos tech
+# Radar de eventos
 
-Mapa y calendario de **competiciones de robótica, hackatones, eventos de tecnología, concursos aeroespaciales y congresos** de todo el mundo, con filtros por ámbito (mundo, continente o país), tipo, mes, precio, formato y público.
+Mapa y calendario de **competiciones de robótica, hackatones, concursos de cohetes y satélites, competiciones de vehículos, ferias de tecnología y congresos** de todo el mundo, con sus plazos de inscripción. Lo mantiene [Uni-Makers EPSE](https://unimakers-epse.github.io/), el club de mecatrónica de la Escuela Politécnica Superior de Elche (UMH).
 
-Es una web estática: HTML, CSS y JavaScript sin servidor ni compilación. Funciona directamente en GitHub Pages.
+**Web:** https://unimakers-epse.github.io/radar-eventos/
 
-## Publicarla en GitHub Pages
+Es una web estática: HTML, CSS y JavaScript, sin servidor, sin compilación y sin claves. También funciona abriendo `index.html` en el ordenador.
 
-1. Crea un repositorio nuevo en GitHub (por ejemplo `radar-eventos`) y súbele **todo el contenido de esta carpeta** (que `index.html` quede en la raíz del repositorio).
-   - Desde la web: *Add file → Upload files* y arrastra todos los archivos y carpetas.
-2. Ve a **Settings → Pages**.
-3. En *Build and deployment*, elige **Source: Deploy from a branch**, rama `main` y carpeta `/ (root)`. Pulsa **Save**.
-4. En uno o dos minutos la web estará en `https://TU-USUARIO.github.io/radar-eventos/`.
+## Qué hace
+
+- **Mapa** con los eventos agrupados según el zoom, los nombres de los países en español y anillos de distancia desde Elche o desde tu ubicación. De cerca aparecen las calles.
+- **Barra de meses** bajo el mapa: pulsa un mes para filtrar; con mayúsculas eliges un tramo.
+- **Calendario** mensual y vista de **año completo**, con los eventos y los plazos.
+- **Plazos** de inscripción abiertos, ordenados por urgencia.
+- **Guardados**: marca eventos con la estrella, mira cuáles se pisan y comparte la lista con un enlace.
+- **Filtros** por ámbito, tipo, distancia, inscripción, meses, precio, formato y público. Se guardan en la dirección, así que una búsqueda se puede compartir.
+- **Exportar**: suscripción en Google Calendar (todo, España, solo plazos o por tipo), archivo `.ics` y tabla `.csv`.
+- Tema oscuro y claro, versión para móvil, instalable como aplicación y con copia para usarla **sin conexión**.
+
+Los guardados y la ubicación se quedan en el navegador de cada persona. No hay cookies ni estadísticas.
 
 ## Añadir o corregir un evento
 
@@ -18,38 +25,50 @@ Todos los eventos están en [`data/events.js`](data/events.js). Copia un bloque 
 
 - Si la fecha **está confirmada** en la web oficial: usa `start` y `end` (`AAAA-MM-DD`) y `status: "confirmada"`.
 - Si **no está confirmada**: usa solo `month` (`AAAA-MM`), `status: "estimada"` y explica en `dateNote` de dónde sale el mes. **No se inventan días.**
+- Si se conoce el plazo: `deadline` (`AAAA-MM-DD`), `deadlineWhat` (qué se cierra ese día) y `signupSource` (dónde lo has visto). Si solo se sabe el estado, `signup: "abierta"`, `"cerrada"` o `"pronto"`.
 - Pon siempre en `source` la página donde has comprobado la fecha.
-- Si el país es nuevo, añádelo en `COUNTRIES` (arriba del mismo archivo) con su continente y su código numérico ISO 3166 (sirve para resaltarlo en el mapa).
+- Si el país es nuevo, añádelo en `COUNTRIES` (arriba del mismo archivo) con su continente y su código numérico ISO 3166, que sirve para resaltarlo en el mapa.
+- Al terminar una revisión, cambia `DATA_DATE`.
 
-Cualquier persona puede proponer cambios con un *pull request* sobre ese archivo.
+Para comprobar que no se ha colado ningún fallo: `node tools/check-events.mjs`.
 
-## Exportar a Google Calendar
+Quien no use GitHub a diario puede proponer un evento con el [formulario](https://github.com/unimakers-epse/radar-eventos/issues/new?template=evento.yml).
 
-El botón **«Exportar a Google Calendar»** (en la lista y en el calendario) da dos opciones:
+## Calendarios para suscribirse
 
-1. **Suscribirse:** añade el calendario `calendario.ics` de la web a Google Calendar y se actualiza solo. Solo funciona con la web ya publicada en GitHub Pages (por https).
-2. **Descargar e importar:** descarga un `.ics` con los eventos que se ven en ese momento con los filtros. Se importa en Google Calendar → Ajustes → *Importar y exportar*.
+| Archivo | Contenido |
+|---|---|
+| `calendario.ics` | Todos los eventos con día confirmado y todos los plazos |
+| `calendarios/espana.ics` | Solo España |
+| `calendarios/plazos.ics` | Solo plazos de inscripción |
+| `calendarios/robotica.ics`, `hackathon.ics`, `espacio.ics`, `vehiculos.ics`, `tech.ics`, `ciencia.ics` | Uno por tipo |
 
-Solo se exportan eventos con **fecha confirmada**; los «por confirmar» no tienen día y no se inventan.
-
-`calendario.ics` se genera a partir de `data/events.js`:
-
-- Automáticamente: la acción `.github/workflows/calendario.yml` lo regenera cada vez que cambias `data/events.js` en la rama `main`. Si es la primera vez, ve a *Settings → Actions → General → Workflow permissions* y marca **Read and write permissions** para que pueda guardar el archivo.
-- A mano: `node tools/build-ics.mjs` y sube el `calendario.ics` resultante.
+La acción `.github/workflows/calendario.yml` revisa los datos y regenera estos archivos cada vez que cambia `data/events.js` en `main`. Necesita *Settings → Actions → General → Workflow permissions → Read and write permissions*. A mano: `node tools/build-ics.mjs`.
 
 Google Calendar refresca las suscripciones cada varias horas, así que un cambio puede tardar en aparecer.
 
-## Qué hace la web
+## Cómo está organizado
 
-- **Mapa** con los eventos agrupados según el zoom; al pulsar un grupo se acerca a esa zona.
-- **Calendario** mensual con una barra de los 12 meses. Los eventos sin día confirmado aparecen aparte, en el mes que les toca.
-- **Lista** ordenable por fecha, nombre o país.
-- **Filtros**: ámbito (todo el mundo, un continente o un país), tipo de evento, búsqueda por texto, rango de meses, fecha confirmada o por confirmar, precio, formato (presencial, híbrido, en línea), público (universidad, escolar, profesional, abierto) y ocultar los ya celebrados.
-- **Ficha de cada evento** con web oficial, enlace a Google Calendar, descarga `.ics`, cómo llegar, enlace directo (`#ev-id`) y la fuente de la fecha.
-- Tema claro y oscuro, y diseño adaptado a móvil.
+| Archivo | Para qué |
+|---|---|
+| `data/events.js` | Los eventos |
+| `data/world.js` | Contornos y nombres de los países |
+| `js/nucleo.js` | Fechas, distancias, filtros y estado |
+| `js/mapa.js` | El mapa |
+| `js/vistas.js` | Lista, barra de meses, calendario y año |
+| `js/ficha.js` | Ficha de cada evento, exportar e información |
+| `js/app.js` | Conecta los botones con todo lo anterior |
+| `css/style.css` | Aspecto; los colores están al principio |
+| `sw.js` | Uso sin conexión |
+
+Si añades un archivo que la web necesite sin conexión, ponlo en la lista de `sw.js`. Si cambias una imagen, una fuente o Leaflet, sube el número de `CACHE` en ese mismo archivo.
+
+## Publicarla en otra cuenta
+
+Sube todo el contenido a un repositorio, con `index.html` en la raíz, y en **Settings → Pages** elige *Deploy from a branch*, rama `main`, carpeta `/ (root)`. Cambia también la dirección del repositorio en `js/nucleo.js` (`R.REPO`) y las direcciones de `og:` en `index.html`.
 
 ## Créditos
 
-- Mapa: [Leaflet](https://leafletjs.com/) (licencia BSD-2, incluido en `js/vendor/`), contornos de países de [Natural Earth](https://www.naturalearthdata.com/) vía `world-atlas` (dominio público), teselas de Esri (World Light/Dark Gray Canvas; © Esri, HERE, Garmin, © OpenStreetMap). Se usan porque no necesitan clave.
-- Tipografías: Space Grotesk e Inter (Google Fonts).
-- Hecho por Uni-Makers EPSE. Datos revisados el 17 de diciembre de 2026.
+- Mapa: [Leaflet](https://leafletjs.com/) (licencia BSD-2, en `js/vendor/`), contornos de [Natural Earth](https://www.naturalearthdata.com/) (dominio público) y calles de Esri (World Light/Dark Gray Canvas; © Esri, HERE, Garmin, © OpenStreetMap).
+- Tipografía: [Archivo](https://github.com/Omnibus-Type/Archivo), con licencia SIL Open Font (en `css/fuentes/`).
+- Hecho por Uni-Makers EPSE. Datos revisados el 23 de diciembre de 2026.

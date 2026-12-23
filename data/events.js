@@ -12,6 +12,11 @@
   year      AAAA, si solo se sabe el año (sin mes)
   status    confirmada | estimada  (estimada = solo se sabe el mes)
   dateNote  explicación de la fecha (obligatoria si es estimada)
+  signup    abierta | cerrada | pronto  (estado de la inscripción, si se conoce)
+  deadline  AAAA-MM-DD, último día para apuntarse (solo si es oficial)
+  deadlineWhat  qué se cierra ese día ("Inscripción de equipos", "Quiz de acceso"…)
+  signupNote    detalle sobre la inscripción (opcional)
+  signupSource  página donde se comprobó el plazo (obligatoria si hay signup o deadline)
   city, venue, country (código ISO de 2 letras, ver COUNTRIES abajo)
   lat, lon  coordenadas de la sede (null si es online o sin sede fija)
   format    presencial | online | hibrido
@@ -22,6 +27,9 @@
   desc      descripción breve
   tags      palabras clave para la búsqueda
 */
+// Fecha de la última revisión de los datos (se muestra en la web)
+window.DATA_DATE = "2026-12-23";
+
 window.COUNTRIES = {
   ES: { n: "España", cont: "Europa", num: "724" },
   PT: { n: "Portugal", cont: "Europa", num: "620" },
@@ -73,11 +81,10 @@ window.EVENTS = [
     desc: "El gran congreso mundial de conectividad: 5G/6G, IA, dispositivos y telecomunicaciones.",
     tags: ["congreso", "móvil", "5g", "telecomunicaciones"] },
 
-  { id: "4yfn-2027", name: "4YFN 2027 (Four Years From Now)", cat: "tech", month: "2027-03", status: "estimada",
-    dateNote: "Se celebra cada año a la vez que el MWC; fechas exactas por confirmar.",
+  { id: "4yfn-2027", name: "4YFN 2027 (Four Years From Now)", cat: "tech", start: "2027-03-01", end: "2027-03-04", status: "confirmada",
     city: "Barcelona", venue: "Fira Gran Via", country: "ES", lat: 41.3546, lon: 2.1279,
     format: "presencial", audience: ["profesional", "universidad"], cost: "pago",
-    url: "https://www.4yfn.com/", source: "https://www.mwcbarcelona.com/",
+    url: "https://www.4yfn.com/", source: "https://www.4yfn.com/",
     desc: "Evento de startups e inversión que acompaña al MWC. Buen sitio para proyectos de estudiantes con vocación de empresa.",
     tags: ["startups", "inversión", "emprendimiento"] },
 
@@ -96,11 +103,10 @@ window.EVENTS = [
     desc: "La feria industrial más importante del mundo: automatización, robótica industrial, energía y digitalización. España es el país socio de 2027.",
     tags: ["feria", "industria", "automatización", "robótica industrial"] },
 
-  { id: "advanced-factories-2027", name: "Advanced Factories 2027", cat: "tech", month: "2027-04", status: "estimada",
-    dateNote: "Mes habitual: abril. Fechas exactas por confirmar.",
+  { id: "advanced-factories-2027", name: "Advanced Factories 2027", cat: "tech", start: "2027-03-31", end: "2027-04-02", status: "confirmada",
     city: "Barcelona", venue: "Fira Gran Via", country: "ES", lat: 41.3546, lon: 2.1279,
     format: "presencial", audience: ["profesional"], cost: "variable",
-    url: "https://www.advancedfactories.com/", source: "https://www.advancedfactories.com/",
+    url: "https://www.advancedfactories.com/", source: "https://www.advancedfactories.com/agenda-2027/",
     desc: "Feria de automatización industrial, robótica e industria 4.0.",
     tags: ["industria 4.0", "robótica industrial", "automatización"] },
 
@@ -119,11 +125,10 @@ window.EVENTS = [
     desc: "Gran encuentro de startups, inversores y empresas del sur de Europa. Concurso de startups y programa de estudiantes.",
     tags: ["startups", "emprendimiento", "inversión"] },
 
-  { id: "computex-2027", name: "COMPUTEX 2027", cat: "tech", month: "2027-06", status: "estimada",
-    dateNote: "Mes habitual: finales de mayo o principios de junio. Fechas exactas por confirmar.",
-    city: "Taipéi", venue: "Nangang Exhibition Center", country: "TW", lat: 25.0565, lon: 121.6170,
+  { id: "computex-2027", name: "COMPUTEX 2027", cat: "tech", start: "2027-06-01", end: "2027-06-04", status: "confirmada",
+    city: "Taipéi", venue: "Nangang Exhibition Center", country: "TW", lat: 25.0565, lon: 121.617,
     format: "presencial", audience: ["profesional"], cost: "variable",
-    url: "https://www.computextaipei.com.tw/", source: "https://www.computextaipei.com.tw/",
+    url: "https://www.computextaipei.com.tw/", source: "https://cna.com.tw/news/afe/202609220199.aspx",
     desc: "Feria de hardware, chips, IA y PC más importante de Asia.",
     tags: ["hardware", "chips", "ia"] },
 
@@ -141,11 +146,10 @@ window.EVENTS = [
     desc: "El mayor evento europeo de startups y tecnología. El último día suele estar abierto al público general.",
     tags: ["startups", "feria", "europa"] },
 
-  { id: "automatica-2027", name: "automatica 2027", cat: "tech", month: "2027-06", status: "estimada",
-    dateNote: "Feria bienal que se celebra en junio en Múnich. Fechas exactas por confirmar.",
-    city: "Múnich", venue: "Messe München", country: "DE", lat: 48.1360, lon: 11.6950,
+  { id: "automatica-2027", name: "automatica 2027", cat: "tech", start: "2027-06-22", end: "2027-06-25", status: "confirmada",
+    city: "Múnich", venue: "Messe München", country: "DE", lat: 48.136, lon: 11.695,
     format: "presencial", audience: ["profesional"], cost: "pago",
-    url: "https://automatica-munich.com/", source: "https://automatica-munich.com/",
+    url: "https://automatica-munich.com/", source: "https://automatica-munich.com/en/trade-fair/plan-your-visit/opening-hours/",
     desc: "Feria líder de robótica, automatización inteligente y visión artificial.",
     tags: ["robótica industrial", "automatización", "visión artificial"] },
 
@@ -189,29 +193,29 @@ window.EVENTS = [
     desc: "Siguelíneas, lucha (libre y LEGO), laberinto y recogebot, además de sede regional de Eurobot Junior. Muy cerca de Elche.",
     tags: ["siguelíneas", "sumo", "laberinto", "eurobot junior", "alicante"] },
 
-  { id: "robolid-2027", name: "Robolid 2027", cat: "robotica", month: "2027-04", status: "estimada",
-    dateNote: "Se celebra cada año en abril (por ejemplo, del 16 al 20 de abril en 2018). Fechas de 2027 por confirmar en la web de AMUVa.",
-    city: "Valladolid", venue: "Escuela de Ingenierías Industriales (UVa)", country: "ES", lat: 41.6430, lon: -4.7280,
+  { id: "robolid-2027", name: "Robolid 2027", cat: "robotica", start: "2027-03-12", end: "2027-03-13", status: "confirmada",
+    signup: "pronto", signupNote: "La web de AMUVa indica que las inscripciones aún no están abiertas.", signupSource: "https://amuva.eii.uva.es/",
+    city: "Valladolid", venue: "Ágora de IndUVa · Escuela de Ingenierías Industriales (UVa)", country: "ES", lat: 41.643, lon: -4.728,
     format: "presencial", audience: ["universidad", "abierto"], cost: "variable",
-    url: "https://amuva.eii.uva.es/", source: "https://amuva.eii.uva.es/competiciones/competition",
+    url: "https://amuva.eii.uva.es/", source: "https://amuva.eii.uva.es/",
     desc: "Organizado por la Asociación de Microbótica de la UVa (AMUVa): velocistas, minisumo, robots de combate de 1 libra, rastreadores y más. Da plazas para el All Japan Robot-Sumo y RoboChallenge.",
     tags: ["velocistas", "minisumo", "combate", "siguelíneas"] },
 
   { id: "cybertech-2027", name: "Cybertech 2027", cat: "robotica", month: "2027-04", status: "estimada",
-    dateNote: "La edición de 2026 fue del 13 al 17 de abril en el pabellón de la ETSII. Fechas de 2027 por confirmar.",
-    city: "Madrid", venue: "ETSI Industriales · UPM", country: "ES", lat: 40.4405, lon: -3.6898,
+    dateNote: "La organización anuncia abril de 2027, con los días aún por fijar. En 2026 fue del 13 al 17 de abril.",
+    city: "Madrid", venue: "Pabellón deportivo de la ETSI Industriales · UPM", country: "ES", lat: 40.4405, lon: -3.6898,
     format: "presencial", audience: ["universidad"], cost: "variable",
-    url: "https://www.reset.etsii.upm.es/", source: "https://www.industriales.upm.es/noticias/vuelve-el-mayor-concurso-de-robotica-de-toda-la-upm/",
-    desc: "El mayor concurso de robótica de la UPM, organizado desde 2001 por la asociación Reset. Categorías Classic (para principiantes, con material y tutor), Pro (laberinto y siguelíneas), Sumo y Fórmula Reset. Reparte unos 3.000 € en premios y se puede convalidar por créditos ECTS.",
-    tags: ["siguelíneas", "sumo", "classic", "pro"] },
+    url: "https://reset.etsii.upm.es/cybertech-2027/", source: "https://reset.etsii.upm.es/cybertech-2027/",
+    desc: "El mayor concurso de robótica de la UPM, organizado desde 2001 por la asociación Reset. Categorías Classic (para principiantes: laberinto y siguelíneas), Pro (velocista y micromouse), Sumo teleoperado y Fórmula Reset. Reparte unos 3.000 € en premios y se puede convalidar por créditos ECTS.",
+    tags: ["siguelíneas", "velocistas", "micromouse", "sumo", "classic", "pro"] },
 
-  { id: "vex-worlds-2027", name: "VEX Robotics World Championship 2027", cat: "robotica", month: "2027-04", status: "estimada",
-    dateNote: "Se celebra de nuevo en St. Louis; las fechas detalladas por categoría aún no están publicadas (finales de abril).",
-    city: "St. Louis", venue: "America's Center Convention Complex", country: "US", lat: 38.6292, lon: -90.1874,
+  { id: "vex-worlds-2027", name: "RECF World Championship 2027", cat: "robotica", start: "2027-04-25", end: "2027-05-07", status: "confirmada",
+    dateNote: "Desde 2026, la fundación RECF y VEX organizan mundiales separados. Este es el de RECF.",
+    city: "St. Louis", venue: "St. Louis", country: "US", lat: 38.6292, lon: -90.1874,
     format: "presencial", audience: ["escolar", "universidad"], cost: "pago",
     url: "https://recf.org/recf-world-championship/", source: "https://recf.org/recf-world-championship/",
-    desc: "El mundial de robótica VEX (V5, IQ y VEX U). Hay que clasificarse en torneos previos.",
-    tags: ["vex", "mundial", "clasificatoria"] },
+    desc: "El mundial de robótica escolar y universitaria de la fundación RECF, que hasta 2026 organizaba el VEX Worlds. Hay que clasificarse en torneos previos.",
+    tags: ["recf", "vex", "mundial", "clasificatoria"] },
 
   { id: "first-champ-2027", name: "FIRST Championship 2027", cat: "robotica", start: "2027-04-28", end: "2027-05-01", status: "confirmada",
     city: "Houston", venue: "George R. Brown Convention Center", country: "US", lat: 29.7522, lon: -95.3584,
@@ -220,35 +224,35 @@ window.EVENTS = [
     desc: "Final mundial de FIRST: FIRST LEGO League, FIRST Tech Challenge y FIRST Robotics Competition.",
     tags: ["first", "lego league", "ftc", "frc"] },
 
-  { id: "eurobot-spain-2027", name: "Eurobot Spain 2027", cat: "robotica", month: "2027-04", monthEnd: "2027-05", status: "estimada",
-    dateNote: "La clasificatoria de 2026 terminó a principios de mayo. Fechas de 2027 por confirmar.",
+  { id: "eurobot-spain-2027", name: "Eurobot Spain 2027", cat: "robotica", month: "2027-04", status: "estimada",
+    dateNote: "La fase regional Junior de la Universidad de Alcalá es del 15 al 17 de abril de 2027. Las fechas de la clasificatoria nacional aún no están publicadas (en 2026 fue del 16 al 18 de abril).",
+    signup: "abierta", deadline: "2027-01-15", deadlineWhat: "Inscripción de equipos", signupSource: "https://www.eurobot.es/abrimos-las-inscripciones-para-eurobot-spain-2027/",
     city: "Alcalá de Henares", venue: "Universidad de Alcalá", country: "ES", lat: 40.4818, lon: -3.3643,
     format: "presencial", audience: ["universidad", "abierto"], cost: "variable",
-    url: "https://www.eurobot.org/", source: "https://www.upv.es/noticias-upv/noticia-15787-gromep-alcoi-c-es.html",
+    url: "https://www.eurobot.es/", source: "https://www.eurobot.es/eurobot-spain/regionales-junior-2027/",
     desc: "Clasificatoria nacional de Eurobot, organizada por la Universidad de Alcalá desde hace 25 años. El ganador va a la final europea.",
     tags: ["eurobot", "autónomo", "clasificatoria"] },
 
-  { id: "eurobot-final-2027", name: "Eurobot · Final internacional 2027", cat: "robotica", month: "2027-05", status: "estimada",
-    dateNote: "Suele coincidir con el puente de la Ascensión (28–31 de mayo en 2025). Fechas de 2027 por confirmar.",
-    city: "La Roche-sur-Yon", venue: "La Roche-sur-Yon", country: "FR", lat: 46.6705, lon: -1.4260,
+  { id: "eurobot-final-2027", name: "Eurobot · Final internacional 2027", cat: "robotica", start: "2027-05-05", end: "2027-05-08", status: "confirmada",
+    city: "La Roche-sur-Yon", venue: "Parc Expo Les Oudairies", country: "FR", lat: 46.6705, lon: -1.426,
     format: "presencial", audience: ["universidad", "abierto"], cost: "variable",
-    url: "https://www.eurobot.org/", source: "https://www.eurobot.org/?p=1178",
+    url: "https://www.eurobot.org/", source: "https://www.eurobot.org/events/",
     desc: "Final internacional de Eurobot: robots autónomos con un reto nuevo cada temporada.",
     tags: ["eurobot", "autónomo", "internacional"] },
 
-  { id: "robocup-2027", name: "RoboCup 2027 · Mundial", cat: "robotica", month: "2027-06", monthEnd: "2027-07", status: "estimada",
-    dateNote: "Sede confirmada en Núremberg para junio-julio de 2027. Algunos equipos hablan de 15–21 de junio; fechas oficiales por confirmar.",
+  { id: "robocup-2027", name: "RoboCup 2027 · Mundial", cat: "robotica", start: "2027-06-17", end: "2027-06-21", status: "confirmada",
+    dateNote: "Fechas abiertas al público. El programa completo, con montaje, va del 15 al 21 de junio.",
     city: "Núremberg", venue: "NürnbergMesse", country: "DE", lat: 49.4141, lon: 11.1206,
     format: "presencial", audience: ["universidad", "escolar"], cost: "pago",
-    url: "https://www.robocup.org/", source: "https://www.nuernberg.de/presse/mitteilungen/pm_26870.html",
+    url: "https://2027.robocup.org/", source: "https://2027.robocup.org/",
     desc: "El mundial de robótica autónoma: fútbol de robots, rescate, @Home, industria y RoboCupJunior.",
     tags: ["robocup", "fútbol", "rescate", "junior", "humanoides"] },
 
-  { id: "mate-rov-2027", name: "MATE ROV World Championship 2027", cat: "robotica", month: "2027-06", status: "estimada",
-    dateNote: "Fechas publicadas por terceros; confírmalas en la web oficial.",
-    city: "Federal Way (Washington)", venue: "Federal Way", country: "US", lat: 47.3223, lon: -122.3126,
+  { id: "mate-rov-2027", name: "MATE ROV World Championship 2027", cat: "robotica", start: "2027-06-24", end: "2027-06-26", status: "confirmada",
+    dateNote: "Las inspecciones de seguridad son el 22 y 23 de junio.",
+    city: "Federal Way (Washington)", venue: "Weyerhaeuser King County Aquatic Center", country: "US", lat: 47.3223, lon: -122.3126,
     format: "presencial", audience: ["escolar", "universidad"], cost: "pago",
-    url: "https://materovcompetition.org/", source: "https://www.bilimsenligi.com/2027-uluslararasi-robotik-yarismalari-ve-basvuru-takvimi.html",
+    url: "https://materovcompetition.org/", source: "https://materovcompetition.org/world-championship",
     desc: "Mundial de vehículos submarinos teledirigidos (ROV) para estudiantes.",
     tags: ["submarino", "rov", "mundial"] },
 
@@ -291,19 +295,19 @@ window.EVENTS = [
     desc: "Hackatón largo (más de dos semanas) asociado a DeveloperWeek. Inscripción gratuita en Devpost. Admite participantes internacionales.",
     tags: ["online", "software", "devpost"] },
 
-  { id: "treehacks-2027", name: "TreeHacks 2027", cat: "hackathon", month: "2027-02", status: "estimada",
-    dateNote: "Mes habitual: febrero. Fechas exactas por confirmar.",
+  { id: "treehacks-2027", name: "TreeHacks 2027", cat: "hackathon", start: "2027-02-12", end: "2027-02-14", status: "confirmada",
+    signup: "cerrada", signupNote: "Las solicitudes cerraron el 1 de noviembre.", signupSource: "https://findhackathons.com/hackathons/treehacks",
     city: "Stanford", venue: "Stanford University", country: "US", lat: 37.4275, lon: -122.1697,
     format: "presencial", audience: ["universidad"], cost: "gratis",
     url: "https://www.treehacks.com/", source: "https://www.treehacks.com/",
     desc: "El hackatón de Stanford, con selección de participantes de todo el mundo.",
     tags: ["stanford", "software", "hardware"] },
 
-  { id: "hackudc-2027", name: "HackUDC 2027", cat: "hackathon", month: "2027-02", status: "estimada",
-    dateNote: "En 2026 fue del 27 de febrero al 1 de marzo. Fechas de 2027 por confirmar.",
-    city: "A Coruña", venue: "Facultad de Informática · UDC", country: "ES", lat: 43.3333, lon: -8.4110,
+  { id: "hackudc-2027", name: "HackUDC 2027", cat: "hackathon", start: "2027-02-26", end: "2027-02-28", status: "confirmada",
+    signup: "cerrada", signupNote: "Inscripción y lista de espera cerradas: aforo completo.", signupSource: "https://hackudc.com/",
+    city: "A Coruña", venue: "Facultad de Informática · UDC (Elviña)", country: "ES", lat: 43.3333, lon: -8.411,
     format: "presencial", audience: ["universidad"], cost: "gratis",
-    url: "https://hackudc.gpul.org/", source: "https://hackudc.gpul.org/",
+    url: "https://hackudc.com/", source: "https://hackudc.com/",
     desc: "Hackatón de código abierto de 36 horas organizado por GPUL. Gratis, con comida incluida; más de 400 participantes.",
     tags: ["open source", "36h", "galicia"] },
 
@@ -379,19 +383,21 @@ window.EVENTS = [
     desc: "Final del reto de la ESA para diseñar, construir y lanzar un minisatélite del tamaño de una lata. Antes hay finales regionales entre marzo y abril.",
     tags: ["cansat", "esa", "esero", "satélite"] },
 
-  { id: "irec-2027", name: "IREC · Intercollegiate Rocket Engineering Competition", cat: "espacio", month: "2027-06", status: "estimada",
-    dateNote: "Antes era el Spaceport America Cup (Nuevo México); la competición de ESRA se traslada a Midland (Texas). Mes habitual: junio. Fechas por confirmar.",
-    city: "Midland (Texas)", venue: "Midland", country: "US", lat: 31.9974, lon: -102.0779,
+  { id: "irec-2027", name: "IREC · Intercollegiate Rocket Engineering Competition", cat: "espacio", start: "2027-06-14", end: "2027-06-19", status: "confirmada",
+    dateNote: "Lanzamientos del 16 al 19 de junio. Antes era la Spaceport America Cup (Nuevo México).",
+    signup: "cerrada", signupNote: "La inscripción de equipos fue del 5 al 23 de octubre de 2026.", signupSource: "https://static1.squarespace.com/static/687d3841f7d71450d1ba824d/t/6ab023edee2d0a47cdf7193d/1789928429510/2027+IREC+IMS+REV+P1.pdf",
+    city: "Midland (Texas)", venue: "Horseshoe Pavilion", country: "US", lat: 31.9974, lon: -102.0779,
     format: "presencial", audience: ["universidad"], cost: "pago",
-    url: "https://www.soundingrocket.org/", source: "https://www.yahoo.com/news/spaceport-america-cup-moving-midland-010203838.html",
+    url: "https://www.soundingrocket.org/", source: "https://spacejobs.now/learn/student-space-and-rocketry-competitions-2027",
     desc: "La mayor competición universitaria de cohetes del mundo, con lanzamientos de hasta 45.000 pies.",
     tags: ["cohetes", "esra", "universidad"] },
 
   { id: "euroc-2027", name: "EuRoC 2027 · European Rocketry Challenge", cat: "espacio", month: "2027-10", status: "estimada",
-    dateNote: "En 2026 fue del 15 al 21 de octubre en Constância. Las fechas de 2027 y el plazo de solicitud (en 2026 cerró el 20 de mayo) están por confirmar.",
-    city: "Constância", venue: "Constância y Campo Militar de Santa Margarida", country: "PT", lat: 39.4770, lon: -8.3390,
+    dateNote: "En 2026 fue del 15 al 21 de octubre. Las fechas de 2027 están por confirmar.",
+    signup: "pronto", signupNote: "En 2026 el plazo de solicitud cerró el 20 de mayo.", signupSource: "https://ptspace.pt/applications-open-for-the-7th-edition-of-euroc/",
+    city: "Constância", venue: "Constância y Campo Militar de Santa Margarida", country: "PT", lat: 39.477, lon: -8.339,
     format: "presencial", audience: ["universidad"], cost: "variable",
-    url: "https://euroc.pt/", source: "https://ptspace.pt/?p=86968",
+    url: "https://euroc.pt/", source: "https://ptspace.pt/applications-open-for-the-7th-edition-of-euroc/",
     desc: "La competición europea de cohetes para equipos universitarios, organizada por la Agencia Espacial Portuguesa con apoyo de la ESA.",
     tags: ["cohetes", "europa", "esa", "universidad"] },
 
@@ -442,7 +448,8 @@ window.EVENTS = [
     tags: ["eficiencia", "coche"] },
 
   { id: "herc-2027", name: "NASA Human Exploration Rover Challenge 2027", cat: "espacio", start: "2027-04-22", end: "2027-04-24", status: "confirmada",
-    city: "Huntsville (Alabama)", venue: "U.S. Space & Rocket Center", country: "US", lat: 34.7110, lon: -86.6540,
+    signup: "cerrada", signupNote: "Las propuestas se entregaban hasta el 17 de septiembre de 2026.", signupSource: "https://spacejobs.now/learn/student-space-and-rocketry-competitions-2027",
+    city: "Huntsville (Alabama)", venue: "U.S. Space & Rocket Center", country: "US", lat: 34.711, lon: -86.654,
     format: "presencial", audience: ["universidad", "escolar"], cost: "variable",
     url: "https://www.nasa.gov/herc", source: "https://www.nasa.gov/herc",
     desc: "Reto de la NASA para diseñar y construir un rover de propulsión humana. Abierto a universidades y centros de secundaria de cualquier país.",
@@ -456,11 +463,11 @@ window.EVENTS = [
     desc: "Una de las mayores competiciones de robots de Europa: unos 300 robots en 17 pruebas (sumo, siguelíneas, combate…).",
     tags: ["sumo", "siguelíneas", "combate", "polonia"] },
 
-  { id: "urc-2027", name: "University Rover Challenge 2027", cat: "espacio", month: "2027-05", monthEnd: "2027-06", status: "estimada",
-    dateNote: "La final de 2026 fue del 27 al 30 de mayo. Fechas de 2027 por confirmar.",
+  { id: "urc-2027", name: "University Rover Challenge 2027", cat: "espacio", start: "2027-06-02", end: "2027-06-05", status: "confirmada",
+    signup: "cerrada", signupNote: "El registro de equipos cerró el 30 de octubre de 2026.", signupSource: "https://urc.marssociety.org/",
     city: "Hanksville (Utah)", venue: "Mars Desert Research Station", country: "US", lat: 38.4063, lon: -110.7919,
     format: "presencial", audience: ["universidad"], cost: "pago",
-    url: "https://spaceq.ca/tag/mars-society/", source: "https://spaceq.ca/tag/mars-society/",
+    url: "https://urc.marssociety.org/", source: "https://urc.marssociety.org/",
     desc: "La competición de rovers marcianos de la Mars Society. Hay una fase previa con informe técnico y solo los mejores equipos van a la final.",
     tags: ["rover", "marte", "universidad"] },
 
@@ -478,19 +485,20 @@ window.EVENTS = [
     desc: "La competición europea de Shell Eco-marathon: Mileage Challenge y prueba de conducción autónoma. En 2026 participaron 148 equipos de 28 países.",
     tags: ["eficiencia", "coche", "autónomo", "europa"] },
 
-  { id: "fss-2027", name: "Formula Student Spain 2027", cat: "vehiculos", month: "2027-08", status: "estimada",
-    dateNote: "La edición de 2026 fue del 1 al 7 de agosto. Fechas de 2027 por confirmar.",
-    city: "Montmeló (Barcelona)", venue: "Circuit de Barcelona-Catalunya", country: "ES", lat: 41.5700, lon: 2.2611,
+  { id: "fss-2027", name: "Formula Student Spain 2027", cat: "vehiculos", start: "2027-08-01", end: "2027-08-07", status: "confirmada",
+    deadline: "2027-01-29", deadlineWhat: "Quiz de acceso (11:00)", signupNote: "El quiz en línea decide qué equipos consiguen plaza.", signupSource: "https://www.formulastudent.es/noticeboard",
+    city: "Montmeló (Barcelona)", venue: "Circuit de Barcelona-Catalunya", country: "ES", lat: 41.57, lon: 2.2611,
     format: "presencial", audience: ["universidad"], cost: "pago",
     url: "https://www.formulastudent.es/", source: "https://www.formulastudent.es/noticeboard",
     desc: "Competición de monoplazas diseñados y construidos por equipos universitarios (combustión, eléctrico y conducción autónoma). La entrada del público es gratuita.",
     tags: ["formula student", "coche", "eléctrico", "autónomo"] },
 
-  { id: "erc-2027", name: "European Rover Challenge 2027", cat: "espacio", month: "2027-09", status: "estimada",
-    dateNote: "La edición de 2026 fue del 4 al 6 de septiembre en Cracovia. Fechas de 2027 por confirmar.",
-    city: "Cracovia", venue: "AGH University of Krakow", country: "PL", lat: 50.0647, lon: 19.9230,
+  { id: "erc-2027", name: "European Rover Challenge 2027", cat: "espacio", month: "2027-08", monthEnd: "2027-09", status: "estimada",
+    dateNote: "La edición de 2026 fue del 4 al 6 de septiembre en Cracovia. El equipo TARS de la UPV, que participa, habla de finales de agosto de 2027; la organización aún no ha publicado las fechas.",
+    signup: "pronto", signupNote: "En 2026 la inscripción de equipos fue del 20 de febrero al 15 de marzo.", signupSource: "https://spacejobs.now/learn/student-space-and-rocketry-competitions-2027",
+    city: "Cracovia", venue: "AGH University of Krakow", country: "PL", lat: 50.0647, lon: 19.923,
     format: "presencial", audience: ["universidad"], cost: "gratis",
-    url: "https://roverchallenge.eu/", source: "https://spacetech.agh.edu.pl/events/detail/s/european-rover-challenge-2026",
+    url: "https://roverchallenge.eu/", source: "https://www.tarsupv.com/",
     desc: "La mayor competición europea de rovers marcianos para equipos universitarios. La participación es gratuita y la final reúne a unos 25 equipos.",
     tags: ["rover", "marte", "europa"] },
 
@@ -571,6 +579,7 @@ window.EVENTS = [
     tags: ["ros", "software", "robótica"] },
 
   { id: "bcn-hackathon-2027", name: "barcelonahackathon 2027", cat: "hackathon", start: "2027-02-12", end: "2027-02-14", status: "confirmada",
+    signup: "pronto", signupNote: "De momento solo hay lista de interesados.", signupSource: "https://www.barcelonahackathon.com/",
     city: "Barcelona", venue: "Sede por anunciar en Barcelona", country: "ES", lat: 41.3874, lon: 2.1686,
     format: "presencial", audience: ["abierto", "universidad"], cost: "gratis",
     url: "https://www.barcelonahackathon.com/es/", source: "https://www.barcelonahackathon.com/es/",
@@ -578,6 +587,7 @@ window.EVENTS = [
     tags: ["48h", "barcelona", "principiantes"] },
 
   { id: "hackuc3m-2027", name: "HackUC3M '27", cat: "hackathon", start: "2027-02-19", end: "2027-02-20", status: "confirmada",
+    signup: "pronto", signupNote: "Las inscripciones aún no están abiertas; en la web puedes pedir que te avisen.", signupSource: "https://hackuc3m.com/",
     city: "Leganés (Madrid)", venue: "EPS · Campus de Leganés UC3M", country: "ES", lat: 40.3324, lon: -3.7651,
     format: "presencial", audience: ["universidad"], cost: "gratis",
     url: "https://hackuc3m.com/", source: "https://hackuc3m.com/",
@@ -614,11 +624,11 @@ window.EVENTS = [
     desc: "Primer hackatón de Vigo, abierto a estudiantes, principiantes, diseñadores y profesionales desde los 14 años. Plaza gratuita.",
     tags: ["vigo", "galicia", "principiantes"] },
 
-  { id: "roboparty-2027", name: "RoboParty 2027", cat: "robotica", month: "2027-03", status: "estimada",
-    dateNote: "La edición de 2026 fue del 25 al 27 de marzo. Fechas de 2027 por confirmar.",
+  { id: "roboparty-2027", name: "RoboParty 2027", cat: "robotica", start: "2027-03-17", end: "2027-03-19", status: "confirmada",
+    signup: "abierta", signupNote: "Plazas limitadas.", signupSource: "https://maisguimaraes.pt/roboparty-celebra-20-anos-em-2027-com-nova-edicao-em-guimaraes/",
     city: "Guimarães", venue: "Pabellón de la Universidade do Minho", country: "PT", lat: 41.4528, lon: -8.2905,
     format: "presencial", audience: ["escolar", "abierto"], cost: "pago",
-    url: "https://www.roboparty.org/", source: "https://www.dei.uminho.pt/en/roboparty-returns-to-guimaraes-today-for-its-18th-edition/",
+    url: "https://www.roboparty.org/", source: "https://maisguimaraes.pt/roboparty-celebra-20-anos-em-2027-com-nova-edicao-em-guimaraes/",
     desc: "Tres días de robótica educativa en la Universidade do Minho: los equipos montan y programan su robot y compiten con él.",
     tags: ["portugal", "educativa"] },
 
@@ -643,11 +653,11 @@ window.EVENTS = [
     desc: "Hackatón de Ethereum de tres días durante la conferencia EthCC. Participación por solicitud, con un depósito en ETH que se devuelve.",
     tags: ["blockchain", "web3", "ethereum"] },
 
-  { id: "fnr-portugal-2027", name: "Festival Nacional de Robótica · RoboCup Portugal Open", cat: "robotica", month: "2027-04", status: "estimada",
-    dateNote: "La edición de 2026 empezó el 23 de abril en Barcelos. Sede y fechas de 2027 por confirmar.",
-    city: "Barcelos", venue: "Pavilhão Municipal de Barcelos", country: "PT", lat: 41.5388, lon: -8.6151,
+  { id: "fnr-portugal-2027", name: "Festival Nacional de Robótica · RoboCup Portugal Open", cat: "robotica", start: "2027-04-21", end: "2027-04-24", status: "confirmada",
+    signup: "abierta", deadline: "2027-04-09", deadlineWhat: "Inscripción de equipos", signupNote: "Hasta el 5 de febrero la cuota sube un 10 %; después, un 20 %.", signupSource: "https://www.festivalnacionalrobotica.pt/en/2027/inscricoes",
+    city: "Felgueiras", venue: "Mercado Municipal de Felgueiras", country: "PT", lat: 41.3662, lon: -8.1977,
     format: "presencial", audience: ["universidad", "escolar"], cost: "variable",
-    url: "https://www.festivalnacionalrobotica.pt/", source: "https://www.robocup.org/events/87",
+    url: "https://www.festivalnacionalrobotica.pt/", source: "https://festivalnacionalrobotica.pt/2027",
     desc: "Festival portugués de robótica con las ligas de RoboCup y RoboCupJunior.",
     tags: ["robocup", "portugal", "junior"] },
 
@@ -697,11 +707,11 @@ window.EVENTS = [
     desc: "Encuentro de la ESA para los equipos ganadores de cada competición nacional de CanSat.",
     tags: ["esa", "cansat", "satélites"] },
 
-  { id: "fs-uk-2027", name: "Formula Student UK 2027", cat: "vehiculos", month: "2027-07", status: "estimada",
-    dateNote: "La edición de 2026 fue en julio (final del 18 al 19). Fechas de 2027 por confirmar.",
+  { id: "fs-uk-2027", name: "Formula Student UK 2027", cat: "vehiculos", start: "2027-07-14", end: "2027-07-18", status: "confirmada",
+    deadline: "2027-03-15", deadlineWhat: "Pago de la cuota de los equipos inscritos", signupSource: "https://imeche-formula-student-2027.eventsairsite.com/key-dates",
     city: "Silverstone", venue: "Silverstone Circuit", country: "GB", lat: 52.0733, lon: -1.0147,
     format: "presencial", audience: ["universidad"], cost: "pago",
-    url: "https://www.imeche.org/events/formula-student", source: "https://www.imeche.org/events/formula-student/spectator-information",
+    url: "https://www.imeche.org/events/formula-student", source: "https://imeche-formula-student-2027.eventsairsite.com/key-dates",
     desc: "Competición del IMechE con más de 100 equipos universitarios: coches de combustión, eléctricos, híbridos y autónomos.",
     tags: ["formula student", "coche"] },
 
@@ -794,5 +804,47 @@ window.EVENTS = [
     format: "presencial", audience: ["abierto", "escolar"], cost: "gratis",
     url: "https://sites.google.com/dictelweb.org/competicionderobotica", source: "https://sites.google.com/dictelweb.org/competicionderobotica",
     desc: "Jornada de competiciones de robots: velocistas, minisumo y laberinto.",
-    tags: ["minisumo", "velocistas", "laberinto"] }
+    tags: ["minisumo", "velocistas", "laberinto"] },
+
+  /* ---------------- AÑADIDOS EL 23-12-2026 ---------------- */
+  { id: "vex-worlds-vegas-2027", name: "VEX Robotics World Championship 2027", cat: "robotica", start: "2027-04-23", end: "2027-04-30", status: "confirmada",
+    dateNote: "Desde 2026, VEX y la fundación RECF organizan mundiales separados. Este es el de VEX.",
+    city: "Las Vegas", venue: "Las Vegas Convention Center", country: "US", lat: 36.1313, lon: -115.151,
+    format: "presencial", audience: ["escolar", "universidad"], cost: "pago",
+    url: "https://vexmn.com/world-championship-info/", source: "https://vexmn.com/world-championship-info/",
+    desc: "El mundial de robótica VEX, por primera vez en Las Vegas. Hay que clasificarse en torneos previos.",
+    tags: ["vex", "mundial", "clasificatoria"] },
+
+  { id: "ggj-madrid-2027", name: "Global Game Jam 2027 · Madrid (UCM)", cat: "hackathon", start: "2027-01-29", end: "2027-01-31", status: "confirmada",
+    signup: "abierta", deadline: "2027-01-15", deadlineWhat: "Inscripción", signupSource: "https://todothon.es/evento/global-game-jam-2027-sede-de-la-universidad-complutense-de-madrid",
+    city: "Madrid", venue: "Biblioteca María Zambrano (UCM)", country: "ES", lat: 40.45, lon: -3.733,
+    format: "presencial", audience: ["universidad", "abierto"], cost: "gratis",
+    url: "https://todothon.es/evento/global-game-jam-2027-sede-de-la-universidad-complutense-de-madrid", source: "https://todothon.es/evento/global-game-jam-2027-sede-de-la-universidad-complutense-de-madrid",
+    desc: "Sede de la Complutense de la Global Game Jam: un fin de semana para crear un videojuego en equipo a partir de un tema sorpresa.",
+    tags: ["videojuegos", "game jam", "programación"] },
+
+  { id: "hacken-2027", name: "Hackén 2027", cat: "tech", start: "2027-04-02", end: "2027-04-03", status: "confirmada",
+    city: "Jaén", venue: "IFEJA · Palacio de Ferias y Congresos", country: "ES", lat: 37.793, lon: -3.776,
+    format: "presencial", audience: ["universidad", "profesional", "abierto"], cost: "pago",
+    url: "https://hacken.es/", source: "https://hacken.es/",
+    desc: "Congreso nacional de ciberseguridad en Jaén, para estudiantes y profesionales, con ponencias y talleres. Entradas desde 30 €.",
+    tags: ["ciberseguridad", "congreso", "andalucía"] },
+
+  { id: "rexus-bexus-2027", name: "REXUS/BEXUS · Convocatoria 2027", cat: "espacio", month: "2027-06", status: "estimada",
+    dateNote: "La ESA prevé abrir la próxima convocatoria en junio de 2027. El día y el plazo aún no están publicados.",
+    signup: "pronto", signupNote: "Se abre en junio de 2027, según la ESA.", signupSource: "https://education.esa.int/esa_academy_opportunities/",
+    city: "Europa", venue: "Convocatoria en línea", country: "XX", lat: null, lon: null,
+    format: "online", audience: ["universidad"], cost: "gratis",
+    url: "https://education.esa.int/esa_academy_opportunities/", source: "https://education.esa.int/esa_academy_opportunities/",
+    desc: "Programa de la ESA, el DLR y la SNSA para que equipos universitarios lancen un experimento en un cohete de sondeo (REXUS) o un globo estratosférico (BEXUS).",
+    tags: ["esa", "cohetes", "globo", "experimento", "convocatoria"] },
+
+  { id: "fly-your-satellite-2027", name: "Fly Your Satellite! · Convocatoria 2027", cat: "espacio", year: "2027", status: "estimada",
+    dateNote: "La ESA espera abrir el próximo ciclo durante 2027, sin mes confirmado.",
+    signup: "pronto", signupNote: "Próximo ciclo previsto para 2027, según la ESA.", signupSource: "https://education.esa.int/esa_academy_opportunities/",
+    city: "Europa", venue: "Convocatoria en línea", country: "XX", lat: null, lon: null,
+    format: "online", audience: ["universidad"], cost: "gratis",
+    url: "https://education.esa.int/esa_academy_opportunities/", source: "https://education.esa.int/esa_academy_opportunities/",
+    desc: "Programa de la ESA que acompaña a equipos universitarios en el diseño, la construcción, los ensayos y el lanzamiento de su CubeSat.",
+    tags: ["esa", "cubesat", "satélite", "convocatoria"] }
 ];
